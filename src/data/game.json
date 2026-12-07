@@ -1,0 +1,805 @@
+{
+  "version": "26.3",
+  "enchantments": [
+    {
+      "id": "binding_curse",
+      "name": "Maldición de ligamiento",
+      "maxLevel": 1,
+      "anvilCost": 8,
+      "items": [
+        "helmet",
+        "chestplate",
+        "leggings",
+        "boots",
+        "elytra"
+      ],
+      "incompatible": [],
+      "treasure": true,
+      "tradeable": true,
+      "curse": true
+    },
+    {
+      "id": "vanishing_curse",
+      "name": "Maldición de desaparición",
+      "maxLevel": 1,
+      "anvilCost": 8,
+      "items": [
+        "helmet",
+        "chestplate",
+        "leggings",
+        "boots",
+        "sword",
+        "axe",
+        "spear",
+        "mace",
+        "bow",
+        "crossbow",
+        "trident",
+        "pickaxe",
+        "shovel",
+        "hoe",
+        "shears",
+        "fishing_rod",
+        "elytra",
+        "shield"
+      ],
+      "incompatible": [],
+      "treasure": true,
+      "tradeable": true,
+      "curse": true
+    },
+    {
+      "id": "riptide",
+      "name": "Propulsión acuática",
+      "maxLevel": 3,
+      "anvilCost": 4,
+      "items": [
+        "trident"
+      ],
+      "incompatible": [
+        "loyalty",
+        "channeling"
+      ],
+      "treasure": false,
+      "tradeable": true,
+      "curse": false
+    },
+    {
+      "id": "channeling",
+      "name": "Conductividad",
+      "maxLevel": 1,
+      "anvilCost": 8,
+      "items": [
+        "trident"
+      ],
+      "incompatible": [
+        "riptide"
+      ],
+      "treasure": false,
+      "tradeable": true,
+      "curse": false
+    },
+    {
+      "id": "wind_burst",
+      "name": "Aeroimpulso",
+      "maxLevel": 3,
+      "anvilCost": 4,
+      "items": [
+        "mace"
+      ],
+      "incompatible": [],
+      "treasure": true,
+      "tradeable": false,
+      "curse": false
+    },
+    {
+      "id": "frost_walker",
+      "name": "Paso helado",
+      "maxLevel": 2,
+      "anvilCost": 4,
+      "items": [
+        "boots"
+      ],
+      "incompatible": [
+        "depth_strider"
+      ],
+      "treasure": true,
+      "tradeable": true,
+      "curse": false
+    },
+    {
+      "id": "lunge",
+      "name": "Estocada",
+      "maxLevel": 3,
+      "anvilCost": 2,
+      "items": [
+        "spear"
+      ],
+      "incompatible": [],
+      "treasure": false,
+      "tradeable": true,
+      "curse": false
+    },
+    {
+      "id": "sharpness",
+      "name": "Filo",
+      "maxLevel": 5,
+      "anvilCost": 1,
+      "items": [
+        "sword",
+        "axe",
+        "spear"
+      ],
+      "incompatible": [
+        "smite",
+        "bane_of_arthropods",
+        "impaling",
+        "density",
+        "breach"
+      ],
+      "treasure": false,
+      "tradeable": true,
+      "curse": false
+    },
+    {
+      "id": "smite",
+      "name": "Golpeo",
+      "maxLevel": 5,
+      "anvilCost": 2,
+      "items": [
+        "sword",
+        "axe",
+        "spear",
+        "mace"
+      ],
+      "incompatible": [
+        "sharpness",
+        "bane_of_arthropods",
+        "impaling",
+        "density",
+        "breach"
+      ],
+      "treasure": false,
+      "tradeable": true,
+      "curse": false
+    },
+    {
+      "id": "bane_of_arthropods",
+      "name": "Perdición de los artrópodos",
+      "maxLevel": 5,
+      "anvilCost": 2,
+      "items": [
+        "sword",
+        "axe",
+        "spear",
+        "mace"
+      ],
+      "incompatible": [
+        "sharpness",
+        "smite",
+        "impaling",
+        "density",
+        "breach"
+      ],
+      "treasure": false,
+      "tradeable": true,
+      "curse": false
+    },
+    {
+      "id": "impaling",
+      "name": "Empalamiento",
+      "maxLevel": 5,
+      "anvilCost": 4,
+      "items": [
+        "trident"
+      ],
+      "incompatible": [
+        "sharpness",
+        "smite",
+        "bane_of_arthropods",
+        "density",
+        "breach"
+      ],
+      "treasure": false,
+      "tradeable": true,
+      "curse": false
+    },
+    {
+      "id": "power",
+      "name": "Poder",
+      "maxLevel": 5,
+      "anvilCost": 1,
+      "items": [
+        "bow"
+      ],
+      "incompatible": [],
+      "treasure": false,
+      "tradeable": true,
+      "curse": false
+    },
+    {
+      "id": "density",
+      "name": "Densidad",
+      "maxLevel": 5,
+      "anvilCost": 2,
+      "items": [
+        "mace"
+      ],
+      "incompatible": [
+        "sharpness",
+        "smite",
+        "bane_of_arthropods",
+        "impaling",
+        "breach"
+      ],
+      "treasure": false,
+      "tradeable": true,
+      "curse": false
+    },
+    {
+      "id": "breach",
+      "name": "Fisura",
+      "maxLevel": 4,
+      "anvilCost": 4,
+      "items": [
+        "mace"
+      ],
+      "incompatible": [
+        "sharpness",
+        "smite",
+        "bane_of_arthropods",
+        "impaling",
+        "density"
+      ],
+      "treasure": false,
+      "tradeable": true,
+      "curse": false
+    },
+    {
+      "id": "piercing",
+      "name": "Perforación",
+      "maxLevel": 4,
+      "anvilCost": 1,
+      "items": [
+        "crossbow"
+      ],
+      "incompatible": [
+        "multishot"
+      ],
+      "treasure": false,
+      "tradeable": true,
+      "curse": false
+    },
+    {
+      "id": "sweeping_edge",
+      "name": "Barrido",
+      "maxLevel": 3,
+      "anvilCost": 4,
+      "items": [
+        "sword"
+      ],
+      "incompatible": [],
+      "treasure": false,
+      "tradeable": true,
+      "curse": false
+    },
+    {
+      "id": "multishot",
+      "name": "Multidisparo",
+      "maxLevel": 1,
+      "anvilCost": 4,
+      "items": [
+        "crossbow"
+      ],
+      "incompatible": [
+        "piercing"
+      ],
+      "treasure": false,
+      "tradeable": true,
+      "curse": false
+    },
+    {
+      "id": "fire_aspect",
+      "name": "Aspecto ígneo",
+      "maxLevel": 2,
+      "anvilCost": 4,
+      "items": [
+        "sword",
+        "spear",
+        "mace"
+      ],
+      "incompatible": [],
+      "treasure": false,
+      "tradeable": true,
+      "curse": false
+    },
+    {
+      "id": "flame",
+      "name": "Fuego",
+      "maxLevel": 1,
+      "anvilCost": 4,
+      "items": [
+        "bow"
+      ],
+      "incompatible": [],
+      "treasure": false,
+      "tradeable": true,
+      "curse": false
+    },
+    {
+      "id": "knockback",
+      "name": "Empuje",
+      "maxLevel": 2,
+      "anvilCost": 2,
+      "items": [
+        "sword",
+        "spear"
+      ],
+      "incompatible": [],
+      "treasure": false,
+      "tradeable": true,
+      "curse": false
+    },
+    {
+      "id": "punch",
+      "name": "Retroceso",
+      "maxLevel": 2,
+      "anvilCost": 4,
+      "items": [
+        "bow"
+      ],
+      "incompatible": [],
+      "treasure": false,
+      "tradeable": true,
+      "curse": false
+    },
+    {
+      "id": "protection",
+      "name": "Protección",
+      "maxLevel": 4,
+      "anvilCost": 1,
+      "items": [
+        "helmet",
+        "chestplate",
+        "leggings",
+        "boots"
+      ],
+      "incompatible": [
+        "blast_protection",
+        "fire_protection",
+        "projectile_protection"
+      ],
+      "treasure": false,
+      "tradeable": true,
+      "curse": false
+    },
+    {
+      "id": "blast_protection",
+      "name": "Protección contra explosiones",
+      "maxLevel": 4,
+      "anvilCost": 4,
+      "items": [
+        "helmet",
+        "chestplate",
+        "leggings",
+        "boots"
+      ],
+      "incompatible": [
+        "protection",
+        "fire_protection",
+        "projectile_protection"
+      ],
+      "treasure": false,
+      "tradeable": true,
+      "curse": false
+    },
+    {
+      "id": "fire_protection",
+      "name": "Protección contra el fuego",
+      "maxLevel": 4,
+      "anvilCost": 2,
+      "items": [
+        "helmet",
+        "chestplate",
+        "leggings",
+        "boots"
+      ],
+      "incompatible": [
+        "protection",
+        "blast_protection",
+        "projectile_protection"
+      ],
+      "treasure": false,
+      "tradeable": true,
+      "curse": false
+    },
+    {
+      "id": "projectile_protection",
+      "name": "Protección contra proyectiles",
+      "maxLevel": 4,
+      "anvilCost": 2,
+      "items": [
+        "helmet",
+        "chestplate",
+        "leggings",
+        "boots"
+      ],
+      "incompatible": [
+        "protection",
+        "blast_protection",
+        "fire_protection"
+      ],
+      "treasure": false,
+      "tradeable": true,
+      "curse": false
+    },
+    {
+      "id": "feather_falling",
+      "name": "Caída de pluma",
+      "maxLevel": 4,
+      "anvilCost": 2,
+      "items": [
+        "boots"
+      ],
+      "incompatible": [],
+      "treasure": false,
+      "tradeable": true,
+      "curse": false
+    },
+    {
+      "id": "fortune",
+      "name": "Fortuna",
+      "maxLevel": 3,
+      "anvilCost": 4,
+      "items": [
+        "axe",
+        "pickaxe",
+        "shovel",
+        "hoe"
+      ],
+      "incompatible": [
+        "silk_touch"
+      ],
+      "treasure": false,
+      "tradeable": true,
+      "curse": false
+    },
+    {
+      "id": "looting",
+      "name": "Botín",
+      "maxLevel": 3,
+      "anvilCost": 4,
+      "items": [
+        "sword",
+        "spear"
+      ],
+      "incompatible": [],
+      "treasure": false,
+      "tradeable": true,
+      "curse": false
+    },
+    {
+      "id": "silk_touch",
+      "name": "Toque de seda",
+      "maxLevel": 1,
+      "anvilCost": 8,
+      "items": [
+        "axe",
+        "pickaxe",
+        "shovel",
+        "hoe"
+      ],
+      "incompatible": [
+        "fortune"
+      ],
+      "treasure": false,
+      "tradeable": true,
+      "curse": false
+    },
+    {
+      "id": "luck_of_the_sea",
+      "name": "Suerte marina",
+      "maxLevel": 3,
+      "anvilCost": 4,
+      "items": [
+        "fishing_rod"
+      ],
+      "incompatible": [],
+      "treasure": false,
+      "tradeable": true,
+      "curse": false
+    },
+    {
+      "id": "efficiency",
+      "name": "Eficiencia",
+      "maxLevel": 5,
+      "anvilCost": 1,
+      "items": [
+        "axe",
+        "pickaxe",
+        "shovel",
+        "hoe",
+        "shears"
+      ],
+      "incompatible": [],
+      "treasure": false,
+      "tradeable": true,
+      "curse": false
+    },
+    {
+      "id": "quick_charge",
+      "name": "Carga rápida",
+      "maxLevel": 3,
+      "anvilCost": 2,
+      "items": [
+        "crossbow"
+      ],
+      "incompatible": [],
+      "treasure": false,
+      "tradeable": true,
+      "curse": false
+    },
+    {
+      "id": "lure",
+      "name": "Atracción",
+      "maxLevel": 3,
+      "anvilCost": 4,
+      "items": [
+        "fishing_rod"
+      ],
+      "incompatible": [],
+      "treasure": false,
+      "tradeable": true,
+      "curse": false
+    },
+    {
+      "id": "respiration",
+      "name": "Respiración",
+      "maxLevel": 3,
+      "anvilCost": 4,
+      "items": [
+        "helmet"
+      ],
+      "incompatible": [],
+      "treasure": false,
+      "tradeable": true,
+      "curse": false
+    },
+    {
+      "id": "aqua_affinity",
+      "name": "Afinidad acuática",
+      "maxLevel": 1,
+      "anvilCost": 4,
+      "items": [
+        "helmet"
+      ],
+      "incompatible": [],
+      "treasure": false,
+      "tradeable": true,
+      "curse": false
+    },
+    {
+      "id": "soul_speed",
+      "name": "Velocidad del alma",
+      "maxLevel": 3,
+      "anvilCost": 8,
+      "items": [
+        "boots"
+      ],
+      "incompatible": [],
+      "treasure": true,
+      "tradeable": false,
+      "curse": false
+    },
+    {
+      "id": "swift_sneak",
+      "name": "Sigilo veloz",
+      "maxLevel": 3,
+      "anvilCost": 8,
+      "items": [
+        "leggings"
+      ],
+      "incompatible": [],
+      "treasure": true,
+      "tradeable": false,
+      "curse": false
+    },
+    {
+      "id": "depth_strider",
+      "name": "Agilidad acuática",
+      "maxLevel": 3,
+      "anvilCost": 4,
+      "items": [
+        "boots"
+      ],
+      "incompatible": [
+        "frost_walker"
+      ],
+      "treasure": false,
+      "tradeable": true,
+      "curse": false
+    },
+    {
+      "id": "thorns",
+      "name": "Espinas",
+      "maxLevel": 3,
+      "anvilCost": 8,
+      "items": [
+        "helmet",
+        "chestplate",
+        "leggings",
+        "boots"
+      ],
+      "incompatible": [],
+      "treasure": false,
+      "tradeable": true,
+      "curse": false
+    },
+    {
+      "id": "loyalty",
+      "name": "Lealtad",
+      "maxLevel": 3,
+      "anvilCost": 2,
+      "items": [
+        "trident"
+      ],
+      "incompatible": [
+        "riptide"
+      ],
+      "treasure": false,
+      "tradeable": true,
+      "curse": false
+    },
+    {
+      "id": "unbreaking",
+      "name": "Irrompibilidad",
+      "maxLevel": 3,
+      "anvilCost": 2,
+      "items": [
+        "helmet",
+        "chestplate",
+        "leggings",
+        "boots",
+        "sword",
+        "axe",
+        "spear",
+        "mace",
+        "bow",
+        "crossbow",
+        "trident",
+        "pickaxe",
+        "shovel",
+        "hoe",
+        "shears",
+        "fishing_rod",
+        "elytra",
+        "shield"
+      ],
+      "incompatible": [],
+      "treasure": false,
+      "tradeable": true,
+      "curse": false
+    },
+    {
+      "id": "infinity",
+      "name": "Infinidad",
+      "maxLevel": 1,
+      "anvilCost": 8,
+      "items": [
+        "bow"
+      ],
+      "incompatible": [
+        "mending"
+      ],
+      "treasure": false,
+      "tradeable": true,
+      "curse": false
+    },
+    {
+      "id": "mending",
+      "name": "Reparación",
+      "maxLevel": 1,
+      "anvilCost": 4,
+      "items": [
+        "helmet",
+        "chestplate",
+        "leggings",
+        "boots",
+        "sword",
+        "axe",
+        "spear",
+        "mace",
+        "bow",
+        "crossbow",
+        "trident",
+        "pickaxe",
+        "shovel",
+        "hoe",
+        "shears",
+        "fishing_rod",
+        "elytra",
+        "shield"
+      ],
+      "incompatible": [
+        "infinity"
+      ],
+      "treasure": true,
+      "tradeable": true,
+      "curse": false
+    }
+  ],
+  "items": {
+    "helmet": {
+      "mc": "netherite_helmet",
+      "name": "Casco de netherita"
+    },
+    "chestplate": {
+      "mc": "netherite_chestplate",
+      "name": "Peto de netherita"
+    },
+    "leggings": {
+      "mc": "netherite_leggings",
+      "name": "Grebas de netherita"
+    },
+    "boots": {
+      "mc": "netherite_boots",
+      "name": "Botas de netherita"
+    },
+    "sword": {
+      "mc": "netherite_sword",
+      "name": "Espada de netherita"
+    },
+    "axe": {
+      "mc": "netherite_axe",
+      "name": "Hacha de netherita"
+    },
+    "spear": {
+      "mc": "netherite_spear",
+      "name": "Lanza de netherita"
+    },
+    "mace": {
+      "mc": "mace",
+      "name": "Maza"
+    },
+    "bow": {
+      "mc": "bow",
+      "name": "Arco"
+    },
+    "crossbow": {
+      "mc": "crossbow",
+      "name": "Ballesta"
+    },
+    "trident": {
+      "mc": "trident",
+      "name": "Tridente"
+    },
+    "pickaxe": {
+      "mc": "netherite_pickaxe",
+      "name": "Pico de netherita"
+    },
+    "shovel": {
+      "mc": "netherite_shovel",
+      "name": "Pala de netherita"
+    },
+    "hoe": {
+      "mc": "netherite_hoe",
+      "name": "Azada de netherita"
+    },
+    "shears": {
+      "mc": "shears",
+      "name": "Tijeras"
+    },
+    "fishing_rod": {
+      "mc": "fishing_rod",
+      "name": "Caña de pescar"
+    },
+    "elytra": {
+      "mc": "elytra",
+      "name": "Élitros"
+    },
+    "shield": {
+      "mc": "shield",
+      "name": "Escudo"
+    }
+  }
+}

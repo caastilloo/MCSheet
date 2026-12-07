@@ -1,0 +1,9 @@
+# Saltos de línea iguales en todos los sistemas; las imágenes, iconos y vídeos, tal cual.
+* text=auto eol=lf
+*.png binary
+*.ico binary
+*.icns binary
+*.webp binary
+*.avif binary
+*.gif binary
+*.mp4 binary

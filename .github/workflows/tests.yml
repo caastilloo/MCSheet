@@ -1,0 +1,26 @@
+name: Pruebas
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  test:
+    # Windows, que es donde se usa la app (y el generador del mapa se compila con MSVC).
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+          cache: npm
+      - run: npm ci
+      - run: npm run lint
+      - run: npm test
+      - run: npm run build
+      - uses: dtolnay/rust-toolchain@stable
+      - uses: Swatinem/rust-cache@v2
+        with:
+          workspaces: src-tauri
+      - run: cargo test
+        working-directory: src-tauri

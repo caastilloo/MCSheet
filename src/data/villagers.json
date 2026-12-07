@@ -1,0 +1,4041 @@
+{
+ "version": "26.3",
+ "levelNames": [
+  "Novato",
+  "Aprendiz",
+  "Oficial",
+  "Experto",
+  "Maestro"
+ ],
+ "professions": [
+  {
+   "id": "librarian",
+   "name": "Bibliotecario",
+   "job": {
+    "id": "lectern",
+    "name": "Atril",
+    "icon": "block/lectern_front.png"
+   },
+   "levels": [
+    {
+     "amount": 2,
+     "trades": [
+      {
+       "wants": {
+        "id": "paper",
+        "count": 24
+       },
+       "gives": {
+        "id": "emerald",
+        "count": 1
+       },
+       "uses": 16,
+       "xp": 2
+      },
+      {
+       "wants": {
+        "id": "emerald",
+        "count": [
+         5,
+         64
+        ]
+       },
+       "extra": {
+        "id": "book",
+        "count": 1
+       },
+       "gives": {
+        "id": "enchanted_book",
+        "count": 1
+       },
+       "uses": 12,
+       "xp": 1,
+       "note": "Encantamiento al azar. El precio depende del encantamiento que salga."
+      },
+      {
+       "wants": {
+        "id": "emerald",
+        "count": 9
+       },
+       "gives": {
+        "id": "bookshelf",
+        "count": 1
+       },
+       "uses": 12,
+       "xp": 1
+      }
+     ]
+    },
+    {
+     "amount": 2,
+     "trades": [
+      {
+       "wants": {
+        "id": "book",
+        "count": 4
+       },
+       "gives": {
+        "id": "emerald",
+        "count": 1
+       },
+       "uses": 12,
+       "xp": 10
+      },
+      {
+       "wants": {
+        "id": "emerald",
+        "count": [
+         5,
+         64
+        ]
+       },
+       "extra": {
+        "id": "book",
+        "count": 1
+       },
+       "gives": {
+        "id": "enchanted_book",
+        "count": 1
+       },
+       "uses": 12,
+       "xp": 5,
+       "note": "Encantamiento al azar. El precio depende del encantamiento que salga."
+      },
+      {
+       "wants": {
+        "id": "emerald",
+        "count": 1
+       },
+       "gives": {
+        "id": "lantern",
+        "count": 1
+       },
+       "uses": 12,
+       "xp": 5
+      }
+     ]
+    },
+    {
+     "amount": 2,
+     "trades": [
+      {
+       "wants": {
+        "id": "ink_sac",
+        "count": 5
+       },
+       "gives": {
+        "id": "emerald",
+        "count": 1
+       },
+       "uses": 12,
+       "xp": 20
+      },
+      {
+       "wants": {
+        "id": "emerald",
+        "count": [
+         5,
+         64
+        ]
+       },
+       "extra": {
+        "id": "book",
+        "count": 1
+       },
+       "gives": {
+        "id": "enchanted_book",
+        "count": 1
+       },
+       "uses": 12,
+       "xp": 10,
+       "note": "Encantamiento al azar. El precio depende del encantamiento que salga."
+      },
+      {
+       "wants": {
+        "id": "emerald",
+        "count": 1
+       },
+       "gives": {
+        "id": "glass",
+        "count": 4
+       },
+       "uses": 12,
+       "xp": 10
+      }
+     ]
+    },
+    {
+     "amount": 2,
+     "trades": [
+      {
+       "wants": {
+        "id": "writable_book",
+        "count": 2
+       },
+       "gives": {
+        "id": "emerald",
+        "count": 1
+       },
+       "uses": 12,
+       "xp": 30
+      },
+      {
+       "wants": {
+        "id": "emerald",
+        "count": [
+         5,
+         64
+        ]
+       },
+       "extra": {
+        "id": "book",
+        "count": 1
+       },
+       "gives": {
+        "id": "enchanted_book",
+        "count": 1
+       },
+       "uses": 12,
+       "xp": 15,
+       "note": "Encantamiento al azar. El precio depende del encantamiento que salga."
+      },
+      {
+       "wants": {
+        "id": "emerald",
+        "count": 5
+       },
+       "gives": {
+        "id": "clock",
+        "count": 1
+       },
+       "uses": 12,
+       "xp": 15
+      },
+      {
+       "wants": {
+        "id": "emerald",
+        "count": 4
+       },
+       "gives": {
+        "id": "compass",
+        "count": 1
+       },
+       "uses": 12,
+       "xp": 15
+      }
+     ]
+    },
+    {
+     "amount": 3,
+     "trades": [
+      {
+       "wants": {
+        "id": "emerald",
+        "count": 3
+       },
+       "gives": {
+        "id": "yellow_candle",
+        "count": 1
+       },
+       "uses": 12,
+       "xp": 30,
+       "variants": [
+        "yellow_candle",
+        "red_candle"
+       ],
+       "varies": "gives"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "cleric",
+   "name": "Clérigo",
+   "job": {
+    "id": "brewing_stand",
+    "name": "Soporte para pociones",
+    "icon": "item/brewing_stand.png"
+   },
+   "levels": [
+    {
+     "amount": 2,
+     "trades": [
+      {
+       "wants": {
+        "id": "rotten_flesh",
+        "count": 32
+       },
+       "gives": {
+        "id": "emerald",
+        "count": 1
+       },
+       "uses": 16,
+       "xp": 2
+      },
+      {
+       "wants": {
+        "id": "emerald",
+        "count": 1
+       },
+       "gives": {
+        "id": "redstone",
+        "count": 2
+       },
+       "uses": 12,
+       "xp": 1
+      }
+     ]
+    },
+    {
+     "amount": 2,
+     "trades": [
+      {
+       "wants": {
+        "id": "gold_ingot",
+        "count": 3
+       },
+       "gives": {
+        "id": "emerald",
+        "count": 1
+       },
+       "uses": 12,
+       "xp": 10
+      },
+      {
+       "wants": {
+        "id": "emerald",
+        "count": 1
+       },
+       "gives": {
+        "id": "lapis_lazuli",
+        "count": 1
+       },
+       "uses": 12,
+       "xp": 5
+      }
+     ]
+    },
+    {
+     "amount": 2,
+     "trades": [
+      {
+       "wants": {
+        "id": "rabbit_foot",
+        "count": 2
+       },
+       "gives": {
+        "id": "emerald",
+        "count": 1
+       },
+       "uses": 12,
+       "xp": 20
+      },
+      {
+       "wants": {
+        "id": "emerald",
+        "count": 4
+       },
+       "gives": {
+        "id": "glowstone",
+        "count": 1
+       },
+       "uses": 12,
+       "xp": 10
+      }
+     ]
+    },
+    {
+     "amount": 2,
+     "trades": [
+      {
+       "wants": {
+        "id": "turtle_scute",
+        "count": 4
+       },
+       "gives": {
+        "id": "emerald",
+        "count": 1
+       },
+       "uses": 12,
+       "xp": 30
+      },
+      {
+       "wants": {
+        "id": "glass_bottle",
+        "count": 9
+       },
+       "gives": {
+        "id": "emerald",
+        "count": 1
+       },
+       "uses": 12,
+       "xp": 30
+      },
+      {
+       "wants": {
+        "id": "emerald",
+        "count": 5
+       },
+       "gives": {
+        "id": "ender_pearl",
+        "count": 1
+       },
+       "uses": 12,
+       "xp": 15
+      }
+     ]
+    },
+    {
+     "amount": 2,
+     "trades": [
+      {
+       "wants": {
+        "id": "nether_wart",
+        "count": 22
+       },
+       "gives": {
+        "id": "emerald",
+        "count": 1
+       },
+       "uses": 12,
+       "xp": 30
+      },
+      {
+       "wants": {
+        "id": "emerald",
+        "count": 3
+       },
+       "gives": {
+        "id": "experience_bottle",
+        "count": 1
+       },
+       "uses": 12,
+       "xp": 30
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "farmer",
+   "name": "Agricultor",
+   "job": {
+    "id": "composter",
+    "name": "Compostador",
+    "icon": "block/composter_side.png"
+   },
+   "levels": [
+    {
+     "amount": 2,
+     "trades": [
+      {
+       "wants": {
+        "id": "wheat",
+        "count": 20
+       },
+       "gives": {
+        "id": "emerald",
+        "count": 1
+       },
+       "uses": 16,
+       "xp": 2
+      },
+      {
+       "wants": {
+        "id": "potato",
+        "count": 26
+       },
+       "gives": {
+        "id": "emerald",
+        "count": 1
+       },
+       "uses": 16,
+       "xp": 2
+      },
+      {
+       "wants": {
+        "id": "carrot",
+        "count": 22
+       },
+       "gives": {
+        "id": "emerald",
+        "count": 1
+       },
+       "uses": 16,
+       "xp": 2
+      },
+      {
+       "wants": {
+        "id": "beetroot",
+        "count": 15
+       },
+       "gives": {
+        "id": "emerald",
+        "count": 1
+       },
+       "uses": 16,
+       "xp": 2
+      },
+      {
+       "wants": {
+        "id": "emerald",
+        "count": 1
+       },
+       "gives": {
+        "id": "bread",
+        "count": 6
+       },
+       "uses": 16,
+       "xp": 1
+      }
+     ]
+    },
+    {
+     "amount": 2,
+     "trades": [
+      {
+       "wants": {
+        "id": "pumpkin",
+        "count": 6
+       },
+       "gives": {
+        "id": "emerald",
+        "count": 1
+       },
+       "uses": 12,
+       "xp": 10
+      },
+      {
+       "wants": {
+        "id": "emerald",
+        "count": 1
+       },
+       "gives": {
+        "id": "pumpkin_pie",
+        "count": 4
+       },
+       "uses": 12,
+       "xp": 5
+      },
+      {
+       "wants": {
+        "id": "emerald",
+        "count": 1
+       },
+       "gives": {
+        "id": "apple",
+        "count": 4
+       },
+       "uses": 16,
+       "xp": 5
+      }
+     ]
+    },
+    {
+     "amount": 2,
+     "trades": [
+      {
+       "wants": {
+        "id": "emerald",
+        "count": 3
+       },
+       "gives": {
+        "id": "cookie",
+        "count": 18
+       },
+       "uses": 12,
+       "xp": 10
+      },
+      {
+       "wants": {
+        "id": "melon",
+        "count": 4
+       },
+       "gives": {
+        "id": "emerald",
+        "count": 1
+       },
+       "uses": 12,
+       "xp": 20
+      }
+     ]
+    },
+    {
+     "amount": 2,
+     "trades": [
+      {
+       "wants": {
+        "id": "emerald",
+        "count": 3
+       },
+       "gives": {
+        "id": "cake",
+        "count": 1
+       },
+       "uses": 12,
+       "xp": 15
+      },
+      {
+       "wants": {
+        "id": "emerald",
+        "count": 1
+       },
+       "gives": {
+        "id": "suspicious_stew",
+        "count": 1
+       },
+       "uses": 12,
+       "xp": 15,
+       "note": "Con un efecto al azar."
+      }
+     ]
+    },
+    {
+     "amount": 2,
+     "trades": [
+      {
+       "wants": {
+        "id": "emerald",
+        "count": 3
+       },
+       "gives": {
+        "id": "golden_carrot",
+        "count": 3
+       },
+       "uses": 12,
+       "xp": 30
+      },
+      {
+       "wants": {
+        "id": "emerald",
+        "count": 4
+       },
+       "gives": {
+        "id": "glistering_melon_slice",
+        "count": 3
+       },
+       "uses": 12,
+       "xp": 30
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "armorer",
+   "name": "Herrero de armaduras",
+   "job": {
+    "id": "blast_furnace",
+    "name": "Alto horno",
+    "icon": "block/blast_furnace_front.png"
+   },
+   "levels": [
+    {
+     "amount": 2,
+     "trades": [
+      {
+       "wants": {
+        "id": "coal",
+        "count": 15
+       },
+       "gives": {
+        "id": "emerald",
+        "count": 1
+       },
+       "uses": 16,
+       "xp": 2
+      },
+      {
+       "wants": {
+        "id": "emerald",
+        "count": 7
+       },
+       "gives": {
+        "id": "iron_leggings",
+        "count": 1
+       },
+       "uses": 12,
+       "xp": 1
+      },
+      {
+       "wants": {
+        "id": "emerald",
+        "count": 4
+       },
+       "gives": {
+        "id": "iron_boots",
+        "count": 1
+       },
+       "uses": 12,
+       "xp": 1
+      },
+      {
+       "wants": {
+        "id": "emerald",
+        "count": 5
+       },
+       "gives": {
+        "id": "iron_helmet",
+        "count": 1
+       },
+       "uses": 12,
+       "xp": 1
+      },
+      {
+       "wants": {
+        "id": "emerald",
+        "count": 9
+       },
+       "gives": {
+        "id": "iron_chestplate",
+        "count": 1
+       },
+       "uses": 12,
+       "xp": 1
+      }
+     ]
+    },
+    {
+     "amount": 2,
+     "trades": [
+      {
+       "wants": {
+        "id": "iron_ingot",
+        "count": 4
+       },
+       "gives": {
+        "id": "emerald",
+        "count": 1
+       },
+       "uses": 12,
+       "xp": 10
+      },
+      {
+       "wants": {
+        "id": "emerald",
+        "count": 36
+       },
+       "gives": {
+        "id": "bell",
+        "count": 1
+       },
+       "uses": 12,
+       "xp": 5
+      },
+      {
+       "wants": {
+        "id": "emerald",
+        "count": 1
+       },
+       "gives": {
+        "id": "chainmail_boots",
+        "count": 1
+       },
+       "uses": 12,
+       "xp": 5
+      },
+      {
+       "wants": {
+        "id": "emerald",
+        "count": 3
+       },
+       "gives": {
+        "id": "chainmail_leggings",
+        "count": 1
+       },
+       "uses": 12,
+       "xp": 5
+      }
+     ]
+    },
+    {
+     "amount": 2,
+     "trades": [
+      {
+       "wants": {
+        "id": "lava_bucket",
+        "count": 1
+       },
+       "gives": {
+        "id": "emerald",
+        "count": 1
+       },
+       "uses": 12,
+       "xp": 20,
+       "variants": [
+        "lava_bucket",
+        "diamond"
+       ],
+       "varies": "wants"
+      },
+      {
+       "wants": {
+        "id": "emerald",
+        "count": 1
+       },
+       "gives": {
+        "id": "chainmail_helmet",
+        "count": 1
+       },
+       "uses": 12,
+       "xp": 10
+      },
+      {
+       "wants": {
+        "id": "emerald",
+        "count": 4
+       },
+       "gives": {
+        "id": "chainmail_chestplate",
+        "count": 1
+       },
+       "uses": 12,
+       "xp": 10
+      },
+      {
+       "wants": {
+        "id": "emerald",
+        "count": 5
+       },
+       "gives": {
+        "id": "shield",
+        "count": 1
+       },
+       "uses": 12,
+       "xp": 10
+      }
+     ]
+    },
+    {
+     "amount": 2,
+     "trades": [
+      {
+       "wants": {
+        "id": "emerald",
+        "count": 14
+       },
+       "gives": {
+        "id": "diamond_leggings",
+        "count": 1
+       },
+       "uses": 3,
+       "xp": 15,
+       "note": "Viene encantado al azar (como en una mesa de encantamientos a nivel 5-19). El precio sube según lo que salga."
+      },
+      {
+       "wants": {
+        "id": "emerald",
+        "count": 8
+       },
+       "gives": {
+        "id": "diamond_boots",
+        "count": 1
+       },
+       "uses": 3,
+       "xp": 15,
+       "note": "Viene encantado al azar (como en una mesa de encantamientos a nivel 5-19). El precio sube según lo que salga."
+      }
+     ]
+    },
+    {
+     "amount": 2,
+     "trades": [
+      {
+       "wants": {
+        "id": "emerald",
+        "count": 8
+       },
+       "gives": {
+        "id": "diamond_helmet",
+        "count": 1
+       },
+       "uses": 3,
+       "xp": 30,
+       "note": "Viene encantado al azar (como en una mesa de encantamientos a nivel 5-19). El precio sube según lo que salga."
+      },
+      {
+       "wants": {
+        "id": "emerald",
+        "count": 16
+       },
+       "gives": {
+        "id": "diamond_chestplate",
+        "count": 1
+       },
+       "uses": 3,
+       "xp": 30,
+       "note": "Viene encantado al azar (como en una mesa de encantamientos a nivel 5-19). El precio sube según lo que salga."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "toolsmith",
+   "name": "Herrero de herramientas",
+   "job": {
+    "id": "smithing_table",
+    "name": "Mesa de herrería",
+    "icon": "block/smithing_table_front.png"
+   },
+   "levels": [
+    {
+     "amount": 2,
+     "trades": [
+      {
+       "wants": {
+        "id": "coal",
+        "count": 15
+       },
+       "gives": {
+        "id": "emerald",
+        "count": 1
+       },
+       "uses": 16,
+       "xp": 2
+      },
+      {
+       "wants": {
+        "id": "emerald",
+        "count": 1
+       },
+       "gives": {
+        "id": "stone_axe",
+        "count": 1
+       },
+       "uses": 12,
+       "xp": 1,
+       "variants": [
+        "stone_axe",
+        "stone_shovel",
+        "stone_pickaxe",
+        "stone_hoe"
+       ],
+       "varies": "gives"
+      }
+     ]
+    },
+    {
+     "amount": 2,
+     "trades": [
+      {
+       "wants": {
+        "id": "iron_ingot",
+        "count": 4
+       },
+       "gives": {
+        "id": "emerald",
+        "count": 1
+       },
+       "uses": 12,
+       "xp": 10
+      },
+      {
+       "wants": {
+        "id": "emerald",
+        "count": 36
+       },
+       "gives": {
+        "id": "bell",
+        "count": 1
+       },
+       "uses": 12,
+       "xp": 5
+      }
+     ]
+    },
+    {
+     "amount": 2,
+     "trades": [
+      {
+       "wants": {
+        "id": "flint",
+        "count": 30
+       },
+       "gives": {
+        "id": "emerald",
+        "count": 1
+       },
+       "uses": 12,
+       "xp": 20
+      },
+      {
+       "wants": {
+        "id": "emerald",
+        "count": 1
+       },
+       "gives": {
+        "id": "iron_axe",
+        "count": 1
+       },
+       "uses": 3,
+       "xp": 10,
+       "note": "Viene encantado al azar (como en una mesa de encantamientos a nivel 5-19). El precio sube según lo que salga."
+      },
+      {
+       "wants": {
+        "id": "emerald",
+        "count": 2
+       },
+       "gives": {
+        "id": "iron_shovel",
+        "count": 1
+       },
+       "uses": 3,
+       "xp": 10,
+       "note": "Viene encantado al azar (como en una mesa de encantamientos a nivel 5-19). El precio sube según lo que salga."
+      },
+      {
+       "wants": {
+        "id": "emerald",
+        "count": 3
+       },
+       "gives": {
+        "id": "iron_pickaxe",
+        "count": 1
+       },
+       "uses": 3,
+       "xp": 10,
+       "note": "Viene encantado al azar (como en una mesa de encantamientos a nivel 5-19). El precio sube según lo que salga."
+      },
+      {
+       "wants": {
+        "id": "emerald",
+        "count": 4
+       },
+       "gives": {
+        "id": "diamond_hoe",
+        "count": 1
+       },
+       "uses": 3,
+       "xp": 10
+      }
+     ]
+    },
+    {
+     "amount": 2,
+     "trades": [
+      {
+       "wants": {
+        "id": "emerald",
+        "count": 12
+       },
+       "gives": {
+        "id": "diamond_axe",
+        "count": 1
+       },
+       "uses": 3,
+       "xp": 15,
+       "note": "Viene encantado al azar (como en una mesa de encantamientos a nivel 5-19). El precio sube según lo que salga."
+      },
+      {
+       "wants": {
+        "id": "emerald",
+        "count": 5
+       },
+       "gives": {
+        "id": "diamond_shovel",
+        "count": 1
+       },
+       "uses": 3,
+       "xp": 15,
+       "note": "Viene encantado al azar (como en una mesa de encantamientos a nivel 5-19). El precio sube según lo que salga."
+      },
+      {
+       "wants": {
+        "id": "diamond",
+        "count": 1
+       },
+       "gives": {
+        "id": "emerald",
+        "count": 1
+       },
+       "uses": 12,
+       "xp": 30
+      }
+     ]
+    },
+    {
+     "amount": 2,
+     "trades": [
+      {
+       "wants": {
+        "id": "emerald",
+        "count": 13
+       },
+       "gives": {
+        "id": "diamond_pickaxe",
+        "count": 1
+       },
+       "uses": 3,
+       "xp": 30,
+       "note": "Viene encantado al azar (como en una mesa de encantamientos a nivel 5-19). El precio sube según lo que salga."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "weaponsmith",
+   "name": "Herrero de armas",
+   "job": {
+    "id": "grindstone",
+    "name": "Afiladora",
+    "icon": "block/grindstone_side.png"
+   },
+   "levels": [
+    {
+     "amount": 2,
+     "trades": [
+      {
+       "wants": {
+        "id": "coal",
+        "count": 15
+       },
+       "gives": {
+        "id": "emerald",
+        "count": 1
+       },
+       "uses": 16,
+       "xp": 2
+      },
+      {
+       "wants": {
+        "id": "emerald",
+        "count": 3
+       },
+       "gives": {
+        "id": "iron_axe",
+        "count": 1
+       },
+       "uses": 12,
+       "xp": 1
+      },
+      {
+       "wants": {
+        "id": "emerald",
+        "count": 2
+       },
+       "gives": {
+        "id": "iron_sword",
+        "count": 1
+       },
+       "uses": 12,
+       "xp": 1,
+       "note": "Viene encantado al azar (como en una mesa de encantamientos a nivel 5-19). El precio sube según lo que salga."
+      }
+     ]
+    },
+    {
+     "amount": 2,
+     "trades": [
+      {
+       "wants": {
+        "id": "iron_ingot",
+        "count": 4
+       },
+       "gives": {
+        "id": "emerald",
+        "count": 1
+       },
+       "uses": 12,
+       "xp": 10
+      },
+      {
+       "wants": {
+        "id": "emerald",
+        "count": 36
+       },
+       "gives": {
+        "id": "bell",
+        "count": 1
+       },
+       "uses": 12,
+       "xp": 5
+      }
+     ]
+    },
+    {
+     "amount": 2,
+     "trades": [
+      {
+       "wants": {
+        "id": "flint",
+        "count": 24
+       },
+       "gives": {
+        "id": "emerald",
+        "count": 1
+       },
+       "uses": 12,
+       "xp": 20
+      }
+     ]
+    },
+    {
+     "amount": 2,
+     "trades": [
+      {
+       "wants": {
+        "id": "emerald",
+        "count": 12
+       },
+       "gives": {
+        "id": "diamond_axe",
+        "count": 1
+       },
+       "uses": 3,
+       "xp": 15,
+       "note": "Viene encantado al azar (como en una mesa de encantamientos a nivel 5-19). El precio sube según lo que salga."
+      },
+      {
+       "wants": {
+        "id": "diamond",
+        "count": 1
+       },
+       "gives": {
+        "id": "emerald",
+        "count": 1
+       },
+       "uses": 12,
+       "xp": 30
+      }
+     ]
+    },
+    {
+     "amount": 2,
+     "trades": [
+      {
+       "wants": {
+        "id": "emerald",
+        "count": 8
+       },
+       "gives": {
+        "id": "diamond_sword",
+        "count": 1
+       },
+       "uses": 3,
+       "xp": 30,
+       "note": "Viene encantado al azar (como en una mesa de encantamientos a nivel 5-19). El precio sube según lo que salga."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fletcher",
+   "name": "Flechero",
+   "job": {
+    "id": "fletching_table",
+    "name": "Mesa de flechas",
+    "icon": "block/fletching_table_front.png"
+   },
+   "levels": [
+    {
+     "amount": 2,
+     "trades": [
+      {
+       "wants": {
+        "id": "stick",
+        "count": 32
+       },
+       "gives": {
+        "id": "emerald",
+        "count": 1
+       },
+       "uses": 16,
+       "xp": 2
+      },
+      {
+       "wants": {
+        "id": "emerald",
+        "count": 1
+       },
+       "gives": {
+        "id": "arrow",
+        "count": 16
+       },
+       "uses": 12,
+       "xp": 1
+      },
+      {
+       "wants": {
+        "id": "gravel",
+        "count": 10
+       },
+       "extra": {
+        "id": "emerald",
+        "count": 1
+       },
+       "gives": {
+        "id": "flint",
+        "count": 10
+       },
+       "uses": 12,
+       "xp": 1
+      }
+     ]
+    },
+    {
+     "amount": 2,
+     "trades": [
+      {
+       "wants": {
+        "id": "flint",
+        "count": 26
+       },
+       "gives": {
+        "id": "emerald",
+        "count": 1
+       },
+       "uses": 12,
+       "xp": 10
+      },
+      {
+       "wants": {
+        "id": "emerald",
+        "count": 2
+       },
+       "gives": {
+        "id": "bow",
+        "count": 1
+       },
+       "uses": 12,
+       "xp": 5
+      }
+     ]
+    },
+    {
+     "amount": 2,
+     "trades": [
+      {
+       "wants": {
+        "id": "string",
+        "count": 14
+       },
+       "gives": {
+        "id": "emerald",
+        "count": 1
+       },
+       "uses": 16,
+       "xp": 20
+      },
+      {
+       "wants": {
+        "id": "emerald",
+        "count": 3
+       },
+       "gives": {
+        "id": "crossbow",
+        "count": 1
+       },
+       "uses": 12,
+       "xp": 10
+      }
+     ]
+    },
+    {
+     "amount": 2,
+     "trades": [
+      {
+       "wants": {
+        "id": "feather",
+        "count": 24
+       },
+       "gives": {
+        "id": "emerald",
+        "count": 1
+       },
+       "uses": 16,
+       "xp": 30
+      },
+      {
+       "wants": {
+        "id": "emerald",
+        "count": 2
+       },
+       "gives": {
+        "id": "bow",
+        "count": 1
+       },
+       "uses": 3,
+       "xp": 15,
+       "note": "Viene encantado al azar (como en una mesa de encantamientos a nivel 5-19). El precio sube según lo que salga."
+      }
+     ]
+    },
+    {
+     "amount": 2,
+     "trades": [
+      {
+       "wants": {
+        "id": "tripwire_hook",
+        "count": 8
+       },
+       "gives": {
+        "id": "emerald",
+        "count": 1
+       },
+       "uses": 12,
+       "xp": 30
+      },
+      {
+       "wants": {
+        "id": "emerald",
+        "count": 3
+       },
+       "gives": {
+        "id": "crossbow",
+        "count": 1
+       },
+       "uses": 3,
+       "xp": 15,
+       "note": "Viene encantado al azar (como en una mesa de encantamientos a nivel 5-19). El precio sube según lo que salga."
+      },
+      {
+       "wants": {
+        "id": "emerald",
+        "count": 2
+       },
+       "extra": {
+        "id": "arrow",
+        "count": 5
+       },
+       "gives": {
+        "id": "tipped_arrow",
+        "count": 5
+       },
+       "uses": 12,
+       "xp": 30,
+       "note": "Con un efecto al azar."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "cartographer",
+   "name": "Cartógrafo",
+   "job": {
+    "id": "cartography_table",
+    "name": "Mesa de cartografía",
+    "icon": "block/cartography_table_side3.png"
+   },
+   "levels": [
+    {
+     "amount": 2,
+     "trades": [
+      {
+       "wants": {
+        "id": "paper",
+        "count": 24
+       },
+       "gives": {
+        "id": "emerald",
+        "count": 1
+       },
+       "uses": 12,
+       "xp": 2
+      },
+      {
+       "wants": {
+        "id": "emerald",
+        "count": 7
+       },
+       "gives": {
+        "id": "map",
+        "count": 1
+       },
+       "uses": 12,
+       "xp": 1
+      }
+     ]
+    },
+    {
+     "amount": 2,
+     "trades": [
+      {
+       "wants": {
+        "id": "glass_pane",
+        "count": 11
+       },
+       "gives": {
+        "id": "emerald",
+        "count": 1
+       },
+       "uses": 12,
+       "xp": 10
+      },
+      {
+       "wants": {
+        "id": "emerald",
+        "count": 8
+       },
+       "extra": {
+        "id": "compass",
+        "count": 1
+       },
+       "gives": {
+        "id": "taiga_village_map",
+        "count": 1
+       },
+       "uses": 12,
+       "xp": 5,
+       "note": "Te marca la estructura más cercana.",
+       "biomes": [
+        "pantano",
+        "nieve",
+        "llanura"
+       ]
+      },
+      {
+       "wants": {
+        "id": "emerald",
+        "count": 8
+       },
+       "extra": {
+        "id": "compass",
+        "count": 1
+       },
+       "gives": {
+        "id": "swamp_hut_map",
+        "count": 1
+       },
+       "uses": 12,
+       "xp": 5,
+       "note": "Te marca la estructura más cercana.",
+       "biomes": [
+        "taiga",
+        "nieve",
+        "jungla"
+       ]
+      },
+      {
+       "wants": {
+        "id": "emerald",
+        "count": 8
+       },
+       "extra": {
+        "id": "compass",
+        "count": 1
+       },
+       "gives": {
+        "id": "snowy_village_map",
+        "count": 1
+       },
+       "uses": 12,
+       "xp": 5,
+       "note": "Te marca la estructura más cercana.",
+       "biomes": [
+        "taiga",
+        "pantano"
+       ]
+      },
+      {
+       "wants": {
+        "id": "emerald",
+        "count": 8
+       },
+       "extra": {
+        "id": "compass",
+        "count": 1
+       },
+       "gives": {
+        "id": "savanna_village_map",
+        "count": 1
+       },
+       "uses": 12,
+       "xp": 5,
+       "note": "Te marca la estructura más cercana.",
+       "biomes": [
+        "llanura",
+        "jungla",
+        "desierto"
+       ]
+      },
+      {
+       "wants": {
+        "id": "emerald",
+        "count": 8
+       },
+       "extra": {
+        "id": "compass",
+        "count": 1
+       },
+       "gives": {
+        "id": "plains_village_map",
+        "count": 1
+       },
+       "uses": 12,
+       "xp": 5,
+       "note": "Te marca la estructura más cercana.",
+       "biomes": [
+        "taiga",
+        "nieve",
+        "sabana",
+        "desierto"
+       ]
+      },
+      {
+       "wants": {
+        "id": "emerald",
+        "count": 8
+       },
+       "extra": {
+        "id": "compass",
+        "count": 1
+       },
+       "gives": {
+        "id": "jungle_pyramid_map",
+        "count": 1
+       },
+       "uses": 12,
+       "xp": 5,
+       "note": "Te marca la estructura más cercana.",
+       "biomes": [
+        "pantano",
+        "sabana",
+        "desierto"
+       ]
+      },
+      {
+       "wants": {
+        "id": "emerald",
+        "count": 8
+       },
+       "extra": {
+        "id": "compass",
+        "count": 1
+       },
+       "gives": {
+        "id": "desert_village_map",
+        "count": 1
+       },
+       "uses": 12,
+       "xp": 5,
+       "note": "Te marca la estructura más cercana.",
+       "biomes": [
+        "sabana",
+        "jungla"
+       ]
+      }
+     ]
+    },
+    {
+     "amount": 2,
+     "trades": [
+      {
+       "wants": {
+        "id": "compass",
+        "count": 1
+       },
+       "gives": {
+        "id": "emerald",
+        "count": 1
+       },
+       "uses": 12,
+       "xp": 20
+      },
+      {
+       "wants": {
+        "id": "emerald",
+        "count": 13
+       },
+       "extra": {
+        "id": "compass",
+        "count": 1
+       },
+       "gives": {
+        "id": "ocean_monument_map",
+        "count": 1
+       },
+       "uses": 12,
+       "xp": 10,
+       "note": "Te marca la estructura más cercana."
+      },
+      {
+       "wants": {
+        "id": "emerald",
+        "count": 12
+       },
+       "extra": {
+        "id": "compass",
+        "count": 1
+       },
+       "gives": {
+        "id": "buried_trial_chambers_map",
+        "count": 1
+       },
+       "uses": 12,
+       "xp": 10,
+       "note": "Te marca la estructura más cercana."
+      }
+     ]
+    },
+    {
+     "amount": 2,
+     "trades": [
+      {
+       "wants": {
+        "id": "emerald",
+        "count": 7
+       },
+       "gives": {
+        "id": "item_frame",
+        "count": 1
+       },
+       "uses": 12,
+       "xp": 15
+      },
+      {
+       "wants": {
+        "id": "emerald",
+        "count": 2
+       },
+       "gives": {
+        "id": "white_banner",
+        "count": 1
+       },
+       "uses": 12,
+       "xp": 15,
+       "biomes": [
+        "nieve",
+        "llanura"
+       ]
+      },
+      {
+       "wants": {
+        "id": "emerald",
+        "count": 2
+       },
+       "gives": {
+        "id": "orange_banner",
+        "count": 1
+       },
+       "uses": 12,
+       "xp": 15,
+       "biomes": [
+        "sabana",
+        "desierto"
+       ]
+      },
+      {
+       "wants": {
+        "id": "emerald",
+        "count": 2
+       },
+       "gives": {
+        "id": "magenta_banner",
+        "count": 1
+       },
+       "uses": 12,
+       "xp": 15,
+       "biomes": [
+        "sabana"
+       ]
+      },
+      {
+       "wants": {
+        "id": "emerald",
+        "count": 2
+       },
+       "gives": {
+        "id": "blue_banner",
+        "count": 1
+       },
+       "uses": 12,
+       "xp": 15,
+       "biomes": [
+        "nieve",
+        "taiga"
+       ]
+      },
+      {
+       "wants": {
+        "id": "emerald",
+        "count": 2
+       },
+       "gives": {
+        "id": "light_blue_banner",
+        "count": 1
+       },
+       "uses": 12,
+       "xp": 15,
+       "biomes": [
+        "nieve",
+        "pantano"
+       ]
+      },
+      {
+       "wants": {
+        "id": "emerald",
+        "count": 2
+       },
+       "gives": {
+        "id": "yellow_banner",
+        "count": 1
+       },
+       "uses": 12,
+       "xp": 15,
+       "biomes": [
+        "llanura",
+        "jungla"
+       ],
+       "variants": [
+        "yellow_banner",
+        "brown_banner"
+       ],
+       "varies": "gives"
+      },
+      {
+       "wants": {
+        "id": "emerald",
+        "count": 2
+       },
+       "gives": {
+        "id": "lime_banner",
+        "count": 1
+       },
+       "uses": 12,
+       "xp": 15,
+       "biomes": [
+        "desierto",
+        "taiga"
+       ]
+      },
+      {
+       "wants": {
+        "id": "emerald",
+        "count": 2
+       },
+       "gives": {
+        "id": "pink_banner",
+        "count": 1
+       },
+       "uses": 12,
+       "xp": 15,
+       "biomes": [
+        "taiga",
+        "llanura"
+       ]
+      },
+      {
+       "wants": {
+        "id": "emerald",
+        "count": 2
+       },
+       "gives": {
+        "id": "gray_banner",
+        "count": 1
+       },
+       "uses": 12,
+       "xp": 15,
+       "biomes": [
+        "desierto"
+       ]
+      },
+      {
+       "wants": {
+        "id": "emerald",
+        "count": 2
+       },
+       "gives": {
+        "id": "cyan_banner",
+        "count": 1
+       },
+       "uses": 12,
+       "xp": 15,
+       "biomes": [
+        "desierto",
+        "nieve"
+       ]
+      },
+      {
+       "wants": {
+        "id": "emerald",
+        "count": 2
+       },
+       "gives": {
+        "id": "purple_banner",
+        "count": 1
+       },
+       "uses": 12,
+       "xp": 15,
+       "biomes": [
+        "taiga",
+        "pantano"
+       ]
+      },
+      {
+       "wants": {
+        "id": "emerald",
+        "count": 2
+       },
+       "gives": {
+        "id": "green_banner",
+        "count": 1
+       },
+       "uses": 12,
+       "xp": 15,
+       "biomes": [
+        "desierto",
+        "sabana",
+        "jungla"
+       ]
+      },
+      {
+       "wants": {
+        "id": "emerald",
+        "count": 2
+       },
+       "gives": {
+        "id": "red_banner",
+        "count": 1
+       },
+       "uses": 12,
+       "xp": 15,
+       "biomes": [
+        "nieve",
+        "sabana"
+       ]
+      },
+      {
+       "wants": {
+        "id": "emerald",
+        "count": 2
+       },
+       "gives": {
+        "id": "black_banner",
+        "count": 1
+       },
+       "uses": 12,
+       "xp": 15,
+       "biomes": [
+        "pantano"
+       ]
+      }
+     ]
+    },
+    {
+     "amount": 2,
+     "trades": [
+      {
+       "wants": {
+        "id": "emerald",
+        "count": 8
+       },
+       "gives": {
+        "id": "globe_banner_pattern",
+        "count": 1
+       },
+       "uses": 12,
+       "xp": 30
+      },
+      {
+       "wants": {
+        "id": "emerald",
+        "count": 14
+       },
+       "extra": {
+        "id": "compass",
+        "count": 1
+       },
+       "gives": {
+        "id": "woodland_mansion_map",
+        "count": 1
+       },
+       "uses": 12,
+       "xp": 30,
+       "note": "Te marca la estructura más cercana."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "mason",
+   "name": "Albañil",
+   "job": {
+    "id": "stonecutter",
+    "name": "Cortapiedras",
+    "icon": "block/stonecutter_saw.png"
+   },
+   "levels": [
+    {
+     "amount": 2,
+     "trades": [
+      {
+       "wants": {
+        "id": "clay_ball",
+        "count": 10
+       },
+       "gives": {
+        "id": "emerald",
+        "count": 1
+       },
+       "uses": 16,
+       "xp": 2
+      },
+      {
+       "wants": {
+        "id": "emerald",
+        "count": 1
+       },
+       "gives": {
+        "id": "brick",
+        "count": 10
+       },
+       "uses": 16,
+       "xp": 1
+      }
+     ]
+    },
+    {
+     "amount": 2,
+     "trades": [
+      {
+       "wants": {
+        "id": "stone",
+        "count": 20
+       },
+       "gives": {
+        "id": "emerald",
+        "count": 1
+       },
+       "uses": 16,
+       "xp": 10
+      },
+      {
+       "wants": {
+        "id": "emerald",
+        "count": 1
+       },
+       "gives": {
+        "id": "chiseled_stone_bricks",
+        "count": 4
+       },
+       "uses": 16,
+       "xp": 5
+      }
+     ]
+    },
+    {
+     "amount": 2,
+     "trades": [
+      {
+       "wants": {
+        "id": "granite",
+        "count": 16
+       },
+       "gives": {
+        "id": "emerald",
+        "count": 1
+       },
+       "uses": 16,
+       "xp": 20,
+       "variants": [
+        "granite",
+        "andesite",
+        "diorite"
+       ],
+       "varies": "wants"
+      },
+      {
+       "wants": {
+        "id": "emerald",
+        "count": 1
+       },
+       "gives": {
+        "id": "dripstone_block",
+        "count": 4
+       },
+       "uses": 16,
+       "xp": 10,
+       "variants": [
+        "dripstone_block",
+        "polished_andesite",
+        "polished_diorite",
+        "polished_granite"
+       ],
+       "varies": "gives"
+      }
+     ]
+    },
+    {
+     "amount": 2,
+     "trades": [
+      {
+       "wants": {
+        "id": "quartz",
+        "count": 12
+       },
+       "gives": {
+        "id": "emerald",
+        "count": 1
+       },
+       "uses": 12,
+       "xp": 30
+      },
+      {
+       "wants": {
+        "id": "emerald",
+        "count": 1
+       },
+       "gives": {
+        "id": "white_terracotta",
+        "count": 1
+       },
+       "uses": 12,
+       "xp": 15,
+       "variants": [
+        "white_terracotta",
+        "orange_terracotta",
+        "magenta_terracotta",
+        "light_blue_terracotta",
+        "yellow_terracotta",
+        "lime_terracotta",
+        "pink_terracotta",
+        "gray_terracotta",
+        "light_gray_terracotta",
+        "cyan_terracotta",
+        "purple_terracotta",
+        "blue_terracotta",
+        "brown_terracotta",
+        "green_terracotta",
+        "red_terracotta",
+        "black_terracotta",
+        "white_glazed_terracotta",
+        "orange_glazed_terracotta",
+        "magenta_glazed_terracotta",
+        "light_blue_glazed_terracotta",
+        "yellow_glazed_terracotta",
+        "lime_glazed_terracotta",
+        "pink_glazed_terracotta",
+        "gray_glazed_terracotta",
+        "light_gray_glazed_terracotta",
+        "cyan_glazed_terracotta",
+        "purple_glazed_terracotta",
+        "blue_glazed_terracotta",
+        "brown_glazed_terracotta",
+        "green_glazed_terracotta",
+        "red_glazed_terracotta",
+        "black_glazed_terracotta"
+       ],
+       "varies": "gives"
+      }
+     ]
+    },
+    {
+     "amount": 2,
+     "trades": [
+      {
+       "wants": {
+        "id": "emerald",
+        "count": 1
+       },
+       "gives": {
+        "id": "quartz_pillar",
+        "count": 1
+       },
+       "uses": 12,
+       "xp": 30,
+       "variants": [
+        "quartz_pillar",
+        "quartz_block"
+       ],
+       "varies": "gives"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "butcher",
+   "name": "Carnicero",
+   "job": {
+    "id": "smoker",
+    "name": "Ahumador",
+    "icon": "block/smoker_front.png"
+   },
+   "levels": [
+    {
+     "amount": 2,
+     "trades": [
+      {
+       "wants": {
+        "id": "chicken",
+        "count": 14
+       },
+       "gives": {
+        "id": "emerald",
+        "count": 1
+       },
+       "uses": 16,
+       "xp": 2
+      },
+      {
+       "wants": {
+        "id": "porkchop",
+        "count": 7
+       },
+       "gives": {
+        "id": "emerald",
+        "count": 1
+       },
+       "uses": 16,
+       "xp": 2
+      },
+      {
+       "wants": {
+        "id": "rabbit",
+        "count": 4
+       },
+       "gives": {
+        "id": "emerald",
+        "count": 1
+       },
+       "uses": 16,
+       "xp": 2
+      },
+      {
+       "wants": {
+        "id": "emerald",
+        "count": 1
+       },
+       "gives": {
+        "id": "rabbit_stew",
+        "count": 1
+       },
+       "uses": 12,
+       "xp": 1
+      }
+     ]
+    },
+    {
+     "amount": 2,
+     "trades": [
+      {
+       "wants": {
+        "id": "coal",
+        "count": 15
+       },
+       "gives": {
+        "id": "emerald",
+        "count": 1
+       },
+       "uses": 16,
+       "xp": 2
+      },
+      {
+       "wants": {
+        "id": "emerald",
+        "count": 1
+       },
+       "gives": {
+        "id": "cooked_porkchop",
+        "count": 5
+       },
+       "uses": 16,
+       "xp": 5
+      },
+      {
+       "wants": {
+        "id": "emerald",
+        "count": 1
+       },
+       "gives": {
+        "id": "cooked_chicken",
+        "count": 8
+       },
+       "uses": 16,
+       "xp": 5
+      }
+     ]
+    },
+    {
+     "amount": 2,
+     "trades": [
+      {
+       "wants": {
+        "id": "mutton",
+        "count": 7
+       },
+       "gives": {
+        "id": "emerald",
+        "count": 1
+       },
+       "uses": 16,
+       "xp": 20
+      },
+      {
+       "wants": {
+        "id": "beef",
+        "count": 10
+       },
+       "gives": {
+        "id": "emerald",
+        "count": 1
+       },
+       "uses": 16,
+       "xp": 20
+      }
+     ]
+    },
+    {
+     "amount": 2,
+     "trades": [
+      {
+       "wants": {
+        "id": "dried_kelp_block",
+        "count": 10
+       },
+       "gives": {
+        "id": "emerald",
+        "count": 1
+       },
+       "uses": 12,
+       "xp": 30
+      }
+     ]
+    },
+    {
+     "amount": 2,
+     "trades": [
+      {
+       "wants": {
+        "id": "sweet_berries",
+        "count": 10
+       },
+       "gives": {
+        "id": "emerald",
+        "count": 1
+       },
+       "uses": 12,
+       "xp": 30
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "shepherd",
+   "name": "Pastor",
+   "job": {
+    "id": "loom",
+    "name": "Telar",
+    "icon": "block/loom_front.png"
+   },
+   "levels": [
+    {
+     "amount": 2,
+     "trades": [
+      {
+       "wants": {
+        "id": "white_wool",
+        "count": 18
+       },
+       "gives": {
+        "id": "emerald",
+        "count": 1
+       },
+       "uses": 16,
+       "xp": 2,
+       "variants": [
+        "white_wool",
+        "brown_wool",
+        "gray_wool",
+        "black_wool"
+       ],
+       "varies": "wants"
+      },
+      {
+       "wants": {
+        "id": "emerald",
+        "count": 2
+       },
+       "gives": {
+        "id": "shears",
+        "count": 1
+       },
+       "uses": 12,
+       "xp": 1
+      }
+     ]
+    },
+    {
+     "amount": 2,
+     "trades": [
+      {
+       "wants": {
+        "id": "white_dye",
+        "count": 12
+       },
+       "gives": {
+        "id": "emerald",
+        "count": 1
+       },
+       "uses": 16,
+       "xp": 10,
+       "variants": [
+        "white_dye",
+        "gray_dye",
+        "black_dye",
+        "light_blue_dye",
+        "lime_dye"
+       ],
+       "varies": "wants"
+      },
+      {
+       "wants": {
+        "id": "emerald",
+        "count": 1
+       },
+       "gives": {
+        "id": "white_wool",
+        "count": 1
+       },
+       "uses": 16,
+       "xp": 5,
+       "variants": [
+        "white_wool",
+        "orange_wool",
+        "magenta_wool",
+        "light_blue_wool",
+        "yellow_wool",
+        "lime_wool",
+        "pink_wool",
+        "gray_wool",
+        "light_gray_wool",
+        "cyan_wool",
+        "purple_wool",
+        "blue_wool",
+        "brown_wool",
+        "green_wool",
+        "red_wool",
+        "black_wool"
+       ],
+       "varies": "gives"
+      },
+      {
+       "wants": {
+        "id": "emerald",
+        "count": 1
+       },
+       "gives": {
+        "id": "white_carpet",
+        "count": 4
+       },
+       "uses": 16,
+       "xp": 5,
+       "variants": [
+        "white_carpet",
+        "orange_carpet",
+        "magenta_carpet",
+        "light_blue_carpet",
+        "yellow_carpet",
+        "lime_carpet",
+        "pink_carpet",
+        "gray_carpet",
+        "light_gray_carpet",
+        "cyan_carpet",
+        "purple_carpet",
+        "blue_carpet",
+        "brown_carpet",
+        "green_carpet",
+        "red_carpet",
+        "black_carpet"
+       ],
+       "varies": "gives"
+      }
+     ]
+    },
+    {
+     "amount": 2,
+     "trades": [
+      {
+       "wants": {
+        "id": "yellow_dye",
+        "count": 12
+       },
+       "gives": {
+        "id": "emerald",
+        "count": 1
+       },
+       "uses": 16,
+       "xp": 20,
+       "variants": [
+        "yellow_dye",
+        "light_gray_dye",
+        "orange_dye",
+        "red_dye",
+        "pink_dye"
+       ],
+       "varies": "wants"
+      },
+      {
+       "wants": {
+        "id": "emerald",
+        "count": 3
+       },
+       "gives": {
+        "id": "white_bed",
+        "count": 1
+       },
+       "uses": 12,
+       "xp": 10,
+       "variants": [
+        "white_bed",
+        "orange_bed",
+        "magenta_bed",
+        "light_blue_bed",
+        "yellow_bed",
+        "lime_bed",
+        "pink_bed",
+        "gray_bed",
+        "light_gray_bed",
+        "cyan_bed",
+        "purple_bed",
+        "blue_bed",
+        "brown_bed",
+        "green_bed",
+        "red_bed",
+        "black_bed"
+       ],
+       "varies": "gives"
+      }
+     ]
+    },
+    {
+     "amount": 2,
+     "trades": [
+      {
+       "wants": {
+        "id": "brown_dye",
+        "count": 12
+       },
+       "gives": {
+        "id": "emerald",
+        "count": 1
+       },
+       "uses": 16,
+       "xp": 30,
+       "variants": [
+        "brown_dye",
+        "purple_dye",
+        "blue_dye",
+        "green_dye",
+        "magenta_dye",
+        "cyan_dye"
+       ],
+       "varies": "wants"
+      },
+      {
+       "wants": {
+        "id": "emerald",
+        "count": 3
+       },
+       "gives": {
+        "id": "white_banner",
+        "count": 1
+       },
+       "uses": 12,
+       "xp": 15,
+       "variants": [
+        "white_banner",
+        "orange_banner",
+        "magenta_banner",
+        "light_blue_banner",
+        "yellow_banner",
+        "lime_banner",
+        "pink_banner",
+        "gray_banner",
+        "light_gray_banner",
+        "cyan_banner",
+        "purple_banner",
+        "blue_banner",
+        "brown_banner",
+        "green_banner",
+        "red_banner",
+        "black_banner"
+       ],
+       "varies": "gives"
+      }
+     ]
+    },
+    {
+     "amount": 2,
+     "trades": [
+      {
+       "wants": {
+        "id": "emerald",
+        "count": 2
+       },
+       "gives": {
+        "id": "painting",
+        "count": 3
+       },
+       "uses": 12,
+       "xp": 30
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fisherman",
+   "name": "Pescador",
+   "job": {
+    "id": "barrel",
+    "name": "Barril",
+    "icon": "block/barrel_top.png"
+   },
+   "levels": [
+    {
+     "amount": 2,
+     "trades": [
+      {
+       "wants": {
+        "id": "string",
+        "count": 20
+       },
+       "gives": {
+        "id": "emerald",
+        "count": 1
+       },
+       "uses": 16,
+       "xp": 2
+      },
+      {
+       "wants": {
+        "id": "coal",
+        "count": 10
+       },
+       "gives": {
+        "id": "emerald",
+        "count": 1
+       },
+       "uses": 16,
+       "xp": 2
+      },
+      {
+       "wants": {
+        "id": "cod",
+        "count": 6
+       },
+       "extra": {
+        "id": "emerald",
+        "count": 1
+       },
+       "gives": {
+        "id": "cooked_cod",
+        "count": 6
+       },
+       "uses": 16,
+       "xp": 1
+      },
+      {
+       "wants": {
+        "id": "emerald",
+        "count": 3
+       },
+       "gives": {
+        "id": "cod_bucket",
+        "count": 1
+       },
+       "uses": 16,
+       "xp": 1
+      }
+     ]
+    },
+    {
+     "amount": 2,
+     "trades": [
+      {
+       "wants": {
+        "id": "cod",
+        "count": 15
+       },
+       "gives": {
+        "id": "emerald",
+        "count": 1
+       },
+       "uses": 16,
+       "xp": 10
+      },
+      {
+       "wants": {
+        "id": "salmon",
+        "count": 6
+       },
+       "extra": {
+        "id": "emerald",
+        "count": 1
+       },
+       "gives": {
+        "id": "cooked_salmon",
+        "count": 6
+       },
+       "uses": 16,
+       "xp": 5
+      },
+      {
+       "wants": {
+        "id": "emerald",
+        "count": 2
+       },
+       "gives": {
+        "id": "campfire",
+        "count": 1
+       },
+       "uses": 12,
+       "xp": 5
+      }
+     ]
+    },
+    {
+     "amount": 2,
+     "trades": [
+      {
+       "wants": {
+        "id": "salmon",
+        "count": 13
+       },
+       "gives": {
+        "id": "emerald",
+        "count": 1
+       },
+       "uses": 16,
+       "xp": 20
+      },
+      {
+       "wants": {
+        "id": "emerald",
+        "count": 3
+       },
+       "gives": {
+        "id": "fishing_rod",
+        "count": 1
+       },
+       "uses": 3,
+       "xp": 10,
+       "note": "Viene encantado al azar (como en una mesa de encantamientos a nivel 5-19). El precio sube según lo que salga."
+      }
+     ]
+    },
+    {
+     "amount": 2,
+     "trades": [
+      {
+       "wants": {
+        "id": "tropical_fish",
+        "count": 6
+       },
+       "gives": {
+        "id": "emerald",
+        "count": 1
+       },
+       "uses": 12,
+       "xp": 30
+      }
+     ]
+    },
+    {
+     "amount": 2,
+     "trades": [
+      {
+       "wants": {
+        "id": "pufferfish",
+        "count": 4
+       },
+       "gives": {
+        "id": "emerald",
+        "count": 1
+       },
+       "uses": 12,
+       "xp": 30
+      },
+      {
+       "wants": {
+        "id": "oak_boat",
+        "count": 1
+       },
+       "gives": {
+        "id": "emerald",
+        "count": 1
+       },
+       "uses": 12,
+       "xp": 30,
+       "biomes": [
+        "llanura"
+       ]
+      },
+      {
+       "wants": {
+        "id": "spruce_boat",
+        "count": 1
+       },
+       "gives": {
+        "id": "emerald",
+        "count": 1
+       },
+       "uses": 12,
+       "xp": 30,
+       "biomes": [
+        "taiga",
+        "nieve"
+       ]
+      },
+      {
+       "wants": {
+        "id": "jungle_boat",
+        "count": 1
+       },
+       "gives": {
+        "id": "emerald",
+        "count": 1
+       },
+       "uses": 12,
+       "xp": 30,
+       "biomes": [
+        "desierto",
+        "jungla"
+       ]
+      },
+      {
+       "wants": {
+        "id": "acacia_boat",
+        "count": 1
+       },
+       "gives": {
+        "id": "emerald",
+        "count": 1
+       },
+       "uses": 12,
+       "xp": 30,
+       "biomes": [
+        "sabana"
+       ]
+      },
+      {
+       "wants": {
+        "id": "dark_oak_boat",
+        "count": 1
+       },
+       "gives": {
+        "id": "emerald",
+        "count": 1
+       },
+       "uses": 12,
+       "xp": 30,
+       "biomes": [
+        "pantano"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "leatherworker",
+   "name": "Peletero",
+   "job": {
+    "id": "cauldron",
+    "name": "Caldero",
+    "icon": "item/cauldron.png"
+   },
+   "levels": [
+    {
+     "amount": 2,
+     "trades": [
+      {
+       "wants": {
+        "id": "leather",
+        "count": 6
+       },
+       "gives": {
+        "id": "emerald",
+        "count": 1
+       },
+       "uses": 16,
+       "xp": 2
+      },
+      {
+       "wants": {
+        "id": "emerald",
+        "count": 3
+       },
+       "gives": {
+        "id": "leather_leggings",
+        "count": 1
+       },
+       "uses": 12,
+       "xp": 1,
+       "note": "De un color al azar."
+      },
+      {
+       "wants": {
+        "id": "emerald",
+        "count": 7
+       },
+       "gives": {
+        "id": "leather_chestplate",
+        "count": 1
+       },
+       "uses": 12,
+       "xp": 1,
+       "note": "De un color al azar."
+      }
+     ]
+    },
+    {
+     "amount": 2,
+     "trades": [
+      {
+       "wants": {
+        "id": "flint",
+        "count": 26
+       },
+       "gives": {
+        "id": "emerald",
+        "count": 1
+       },
+       "uses": 12,
+       "xp": 10
+      },
+      {
+       "wants": {
+        "id": "emerald",
+        "count": 5
+       },
+       "gives": {
+        "id": "leather_helmet",
+        "count": 1
+       },
+       "uses": 12,
+       "xp": 5,
+       "note": "De un color al azar."
+      },
+      {
+       "wants": {
+        "id": "emerald",
+        "count": 4
+       },
+       "gives": {
+        "id": "leather_boots",
+        "count": 1
+       },
+       "uses": 12,
+       "xp": 5,
+       "note": "De un color al azar."
+      }
+     ]
+    },
+    {
+     "amount": 2,
+     "trades": [
+      {
+       "wants": {
+        "id": "rabbit_hide",
+        "count": 9
+       },
+       "gives": {
+        "id": "emerald",
+        "count": 1
+       },
+       "uses": 12,
+       "xp": 20
+      },
+      {
+       "wants": {
+        "id": "emerald",
+        "count": 7
+       },
+       "gives": {
+        "id": "leather_chestplate",
+        "count": 1
+       },
+       "uses": 12,
+       "xp": 1,
+       "note": "De un color al azar."
+      }
+     ]
+    },
+    {
+     "amount": 2,
+     "trades": [
+      {
+       "wants": {
+        "id": "turtle_scute",
+        "count": 4
+       },
+       "gives": {
+        "id": "emerald",
+        "count": 1
+       },
+       "uses": 12,
+       "xp": 30
+      },
+      {
+       "wants": {
+        "id": "emerald",
+        "count": 6
+       },
+       "gives": {
+        "id": "leather_horse_armor",
+        "count": 1
+       },
+       "uses": 12,
+       "xp": 15,
+       "note": "De un color al azar."
+      }
+     ]
+    },
+    {
+     "amount": 2,
+     "trades": [
+      {
+       "wants": {
+        "id": "emerald",
+        "count": 6
+       },
+       "gives": {
+        "id": "saddle",
+        "count": 1
+       },
+       "uses": 12,
+       "xp": 30
+      },
+      {
+       "wants": {
+        "id": "emerald",
+        "count": 5
+       },
+       "gives": {
+        "id": "leather_helmet",
+        "count": 1
+       },
+       "uses": 12,
+       "xp": 5,
+       "note": "De un color al azar."
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "items": {
+  "acacia_boat": {
+   "name": "Barca de acacia",
+   "icon": "item/acacia_boat.png"
+  },
+  "andesite": {
+   "name": "Andesita",
+   "icon": "block/andesite.png"
+  },
+  "apple": {
+   "name": "Manzana",
+   "icon": "item/apple.png"
+  },
+  "arrow": {
+   "name": "Flecha",
+   "icon": "item/arrow.png"
+  },
+  "beef": {
+   "name": "Filete crudo",
+   "icon": "item/beef.png"
+  },
+  "beetroot": {
+   "name": "Remolacha",
+   "icon": "item/beetroot.png"
+  },
+  "bell": {
+   "name": "Campana",
+   "icon": "item/bell.png"
+  },
+  "black_banner": {
+   "name": "Estandarte negro",
+   "icon": "block/black_wool.png"
+  },
+  "black_bed": {
+   "name": "Cama negra",
+   "icon": "block/black_wool.png"
+  },
+  "black_carpet": {
+   "name": "Alfombra negra",
+   "icon": "block/black_wool.png"
+  },
+  "black_dye": {
+   "name": "Tinte negro",
+   "icon": "item/black_dye.png"
+  },
+  "black_glazed_terracotta": {
+   "name": "Azulejo negro",
+   "icon": "block/black_glazed_terracotta.png"
+  },
+  "black_terracotta": {
+   "name": "Terracota negra",
+   "icon": "block/black_terracotta.png"
+  },
+  "black_wool": {
+   "name": "Lana negra",
+   "icon": "block/black_wool.png"
+  },
+  "blue_banner": {
+   "name": "Estandarte azul",
+   "icon": "block/blue_wool.png"
+  },
+  "blue_bed": {
+   "name": "Cama azul",
+   "icon": "block/blue_wool.png"
+  },
+  "blue_carpet": {
+   "name": "Alfombra azul",
+   "icon": "block/blue_wool.png"
+  },
+  "blue_dye": {
+   "name": "Tinte azul",
+   "icon": "item/blue_dye.png"
+  },
+  "blue_glazed_terracotta": {
+   "name": "Azulejo azul",
+   "icon": "block/blue_glazed_terracotta.png"
+  },
+  "blue_terracotta": {
+   "name": "Terracota azul",
+   "icon": "block/blue_terracotta.png"
+  },
+  "blue_wool": {
+   "name": "Lana azul",
+   "icon": "block/blue_wool.png"
+  },
+  "book": {
+   "name": "Libro",
+   "icon": "item/book.png"
+  },
+  "bookshelf": {
+   "name": "Librería",
+   "icon": "block/bookshelf.png"
+  },
+  "bow": {
+   "name": "Arco",
+   "icon": "item/bow.png"
+  },
+  "bread": {
+   "name": "Pan",
+   "icon": "item/bread.png"
+  },
+  "brick": {
+   "name": "Ladrillo",
+   "icon": "item/brick.png"
+  },
+  "brown_banner": {
+   "name": "Estandarte marrón",
+   "icon": "block/brown_wool.png"
+  },
+  "brown_bed": {
+   "name": "Cama marrón",
+   "icon": "block/brown_wool.png"
+  },
+  "brown_carpet": {
+   "name": "Alfombra marrón",
+   "icon": "block/brown_wool.png"
+  },
+  "brown_dye": {
+   "name": "Tinte marrón",
+   "icon": "item/brown_dye.png"
+  },
+  "brown_glazed_terracotta": {
+   "name": "Azulejo marrón",
+   "icon": "block/brown_glazed_terracotta.png"
+  },
+  "brown_terracotta": {
+   "name": "Terracota marrón",
+   "icon": "block/brown_terracotta.png"
+  },
+  "brown_wool": {
+   "name": "Lana marrón",
+   "icon": "block/brown_wool.png"
+  },
+  "buried_trial_chambers_map": {
+   "name": "Mapa de cámara de desafío enterrada",
+   "icon": "item/buried_trial_chambers_map.png"
+  },
+  "cake": {
+   "name": "Tarta",
+   "icon": "item/cake.png"
+  },
+  "campfire": {
+   "name": "Hoguera",
+   "icon": "item/campfire.png"
+  },
+  "carrot": {
+   "name": "Zanahoria",
+   "icon": "item/carrot.png"
+  },
+  "chainmail_boots": {
+   "name": "Botas de cota de mallas",
+   "icon": "item/chainmail_boots.png"
+  },
+  "chainmail_chestplate": {
+   "name": "Peto de cota de mallas",
+   "icon": "item/chainmail_chestplate.png"
+  },
+  "chainmail_helmet": {
+   "name": "Casco de cota de mallas",
+   "icon": "item/chainmail_helmet.png"
+  },
+  "chainmail_leggings": {
+   "name": "Grebas de cota de mallas",
+   "icon": "item/chainmail_leggings.png"
+  },
+  "chicken": {
+   "name": "Pollo crudo",
+   "icon": "item/chicken.png"
+  },
+  "chiseled_stone_bricks": {
+   "name": "Ladrillos de piedra cincelados",
+   "icon": "block/chiseled_stone_bricks.png"
+  },
+  "clay_ball": {
+   "name": "Bola de arcilla",
+   "icon": "item/clay_ball.png"
+  },
+  "clock": {
+   "name": "Reloj",
+   "icon": "item/clock_00.png"
+  },
+  "coal": {
+   "name": "Carbón",
+   "icon": "item/coal.png"
+  },
+  "cod": {
+   "name": "Bacalao crudo",
+   "icon": "item/cod.png"
+  },
+  "cod_bucket": {
+   "name": "Cubo con bacalao",
+   "icon": "item/cod_bucket.png"
+  },
+  "compass": {
+   "name": "Brújula",
+   "icon": "item/compass_16.png"
+  },
+  "cooked_chicken": {
+   "name": "Pollo asado",
+   "icon": "item/cooked_chicken.png"
+  },
+  "cooked_cod": {
+   "name": "Bacalao cocinado",
+   "icon": "item/cooked_cod.png"
+  },
+  "cooked_porkchop": {
+   "name": "Chuleta de cerdo cocinada",
+   "icon": "item/cooked_porkchop.png"
+  },
+  "cooked_salmon": {
+   "name": "Salmón ahumado",
+   "icon": "item/cooked_salmon.png"
+  },
+  "cookie": {
+   "name": "Galleta",
+   "icon": "item/cookie.png"
+  },
+  "crossbow": {
+   "name": "Ballesta",
+   "icon": "item/crossbow_standby.png"
+  },
+  "cyan_banner": {
+   "name": "Estandarte cian",
+   "icon": "block/cyan_wool.png"
+  },
+  "cyan_bed": {
+   "name": "Cama cian",
+   "icon": "block/cyan_wool.png"
+  },
+  "cyan_carpet": {
+   "name": "Alfombra cian",
+   "icon": "block/cyan_wool.png"
+  },
+  "cyan_dye": {
+   "name": "Tinte cian",
+   "icon": "item/cyan_dye.png"
+  },
+  "cyan_glazed_terracotta": {
+   "name": "Azulejo cian",
+   "icon": "block/cyan_glazed_terracotta.png"
+  },
+  "cyan_terracotta": {
+   "name": "Terracota cian",
+   "icon": "block/cyan_terracotta.png"
+  },
+  "cyan_wool": {
+   "name": "Lana cian",
+   "icon": "block/cyan_wool.png"
+  },
+  "dark_oak_boat": {
+   "name": "Barca de roble oscuro",
+   "icon": "item/dark_oak_boat.png"
+  },
+  "desert_village_map": {
+   "name": "Mapa de aldea de desierto",
+   "icon": "item/desert_village_map.png"
+  },
+  "diamond": {
+   "name": "Diamante",
+   "icon": "item/diamond.png"
+  },
+  "diamond_axe": {
+   "name": "Hacha de diamante",
+   "icon": "item/diamond_axe.png"
+  },
+  "diamond_boots": {
+   "name": "Botas de diamante",
+   "icon": "item/diamond_boots.png"
+  },
+  "diamond_chestplate": {
+   "name": "Peto de diamante",
+   "icon": "item/diamond_chestplate.png"
+  },
+  "diamond_helmet": {
+   "name": "Casco de diamante",
+   "icon": "item/diamond_helmet.png"
+  },
+  "diamond_hoe": {
+   "name": "Azada de diamante",
+   "icon": "item/diamond_hoe.png"
+  },
+  "diamond_leggings": {
+   "name": "Grebas de diamante",
+   "icon": "item/diamond_leggings.png"
+  },
+  "diamond_pickaxe": {
+   "name": "Pico de diamante",
+   "icon": "item/diamond_pickaxe.png"
+  },
+  "diamond_shovel": {
+   "name": "Pala de diamante",
+   "icon": "item/diamond_shovel.png"
+  },
+  "diamond_sword": {
+   "name": "Espada de diamante",
+   "icon": "item/diamond_sword.png"
+  },
+  "diorite": {
+   "name": "Diorita",
+   "icon": "block/diorite.png"
+  },
+  "dried_kelp_block": {
+   "name": "Bloque de algas secas",
+   "icon": "block/dried_kelp_side.png"
+  },
+  "dripstone_block": {
+   "name": "Bloque de caliza",
+   "icon": "block/dripstone_block.png"
+  },
+  "emerald": {
+   "name": "Esmeralda",
+   "icon": "item/emerald.png"
+  },
+  "enchanted_book": {
+   "name": "Libro encantado",
+   "icon": "item/enchanted_book.png"
+  },
+  "ender_pearl": {
+   "name": "Perla de ender",
+   "icon": "item/ender_pearl.png"
+  },
+  "experience_bottle": {
+   "name": "Frasco con experiencia",
+   "icon": "item/experience_bottle.png"
+  },
+  "feather": {
+   "name": "Pluma",
+   "icon": "item/feather.png"
+  },
+  "fishing_rod": {
+   "name": "Caña de pescar",
+   "icon": "item/fishing_rod.png"
+  },
+  "flint": {
+   "name": "Pedernal",
+   "icon": "item/flint.png"
+  },
+  "glass": {
+   "name": "Cristal",
+   "icon": "block/glass.png"
+  },
+  "glass_bottle": {
+   "name": "Frasco de cristal",
+   "icon": "item/glass_bottle.png"
+  },
+  "glass_pane": {
+   "name": "Panel de cristal",
+   "icon": "block/glass_pane_top.png"
+  },
+  "glistering_melon_slice": {
+   "name": "Rodaja de sandía reluciente",
+   "icon": "item/glistering_melon_slice.png"
+  },
+  "globe_banner_pattern": {
+   "name": "Diseño de estandarte",
+   "icon": "item/globe_banner_pattern.png"
+  },
+  "glowstone": {
+   "name": "Piedra luminosa",
+   "icon": "block/glowstone.png"
+  },
+  "gold_ingot": {
+   "name": "Lingote de oro",
+   "icon": "item/gold_ingot.png"
+  },
+  "golden_carrot": {
+   "name": "Zanahoria dorada",
+   "icon": "item/golden_carrot.png"
+  },
+  "granite": {
+   "name": "Granito",
+   "icon": "block/granite.png"
+  },
+  "gravel": {
+   "name": "Grava",
+   "icon": "block/gravel.png"
+  },
+  "gray_banner": {
+   "name": "Estandarte gris",
+   "icon": "block/gray_wool.png"
+  },
+  "gray_bed": {
+   "name": "Cama gris",
+   "icon": "block/gray_wool.png"
+  },
+  "gray_carpet": {
+   "name": "Alfombra gris",
+   "icon": "block/gray_wool.png"
+  },
+  "gray_dye": {
+   "name": "Tinte gris",
+   "icon": "item/gray_dye.png"
+  },
+  "gray_glazed_terracotta": {
+   "name": "Azulejo gris",
+   "icon": "block/gray_glazed_terracotta.png"
+  },
+  "gray_terracotta": {
+   "name": "Terracota gris",
+   "icon": "block/gray_terracotta.png"
+  },
+  "gray_wool": {
+   "name": "Lana gris",
+   "icon": "block/gray_wool.png"
+  },
+  "green_banner": {
+   "name": "Estandarte verde",
+   "icon": "block/green_wool.png"
+  },
+  "green_bed": {
+   "name": "Cama verde",
+   "icon": "block/green_wool.png"
+  },
+  "green_carpet": {
+   "name": "Alfombra verde",
+   "icon": "block/green_wool.png"
+  },
+  "green_dye": {
+   "name": "Tinte verde",
+   "icon": "item/green_dye.png"
+  },
+  "green_glazed_terracotta": {
+   "name": "Azulejo verde",
+   "icon": "block/green_glazed_terracotta.png"
+  },
+  "green_terracotta": {
+   "name": "Terracota verde",
+   "icon": "block/green_terracotta.png"
+  },
+  "green_wool": {
+   "name": "Lana verde",
+   "icon": "block/green_wool.png"
+  },
+  "ink_sac": {
+   "name": "Saco de tinta",
+   "icon": "item/ink_sac.png"
+  },
+  "iron_axe": {
+   "name": "Hacha de hierro",
+   "icon": "item/iron_axe.png"
+  },
+  "iron_boots": {
+   "name": "Botas de hierro",
+   "icon": "item/iron_boots.png"
+  },
+  "iron_chestplate": {
+   "name": "Peto de hierro",
+   "icon": "item/iron_chestplate.png"
+  },
+  "iron_helmet": {
+   "name": "Casco de hierro",
+   "icon": "item/iron_helmet.png"
+  },
+  "iron_ingot": {
+   "name": "Lingote de hierro",
+   "icon": "item/iron_ingot.png"
+  },
+  "iron_leggings": {
+   "name": "Grebas de hierro",
+   "icon": "item/iron_leggings.png"
+  },
+  "iron_pickaxe": {
+   "name": "Pico de hierro",
+   "icon": "item/iron_pickaxe.png"
+  },
+  "iron_shovel": {
+   "name": "Pala de hierro",
+   "icon": "item/iron_shovel.png"
+  },
+  "iron_sword": {
+   "name": "Espada de hierro",
+   "icon": "item/iron_sword.png"
+  },
+  "item_frame": {
+   "name": "Marco",
+   "icon": "item/item_frame.png"
+  },
+  "jungle_boat": {
+   "name": "Barca de jungla",
+   "icon": "item/jungle_boat.png"
+  },
+  "jungle_pyramid_map": {
+   "name": "Mapa de pirámide de jungla",
+   "icon": "item/jungle_pyramid_map.png"
+  },
+  "lantern": {
+   "name": "Farol",
+   "icon": "item/lantern.png"
+  },
+  "lapis_lazuli": {
+   "name": "Lapislázuli",
+   "icon": "item/lapis_lazuli.png"
+  },
+  "lava_bucket": {
+   "name": "Cubo con lava",
+   "icon": "item/lava_bucket.png"
+  },
+  "leather": {
+   "name": "Cuero",
+   "icon": "item/leather.png"
+  },
+  "leather_boots": {
+   "name": "Botas de cuero",
+   "icon": "item/leather_boots.png"
+  },
+  "leather_chestplate": {
+   "name": "Túnica de cuero",
+   "icon": "item/leather_chestplate.png"
+  },
+  "leather_helmet": {
+   "name": "Sombrero de cuero",
+   "icon": "item/leather_helmet.png"
+  },
+  "leather_horse_armor": {
+   "name": "Armadura de cuero para caballo",
+   "icon": "item/leather_horse_armor.png"
+  },
+  "leather_leggings": {
+   "name": "Pantalones de cuero",
+   "icon": "item/leather_leggings.png"
+  },
+  "light_blue_banner": {
+   "name": "Estandarte azul claro",
+   "icon": "block/light_blue_wool.png"
+  },
+  "light_blue_bed": {
+   "name": "Cama azul claro",
+   "icon": "block/light_blue_wool.png"
+  },
+  "light_blue_carpet": {
+   "name": "Alfombra azul claro",
+   "icon": "block/light_blue_wool.png"
+  },
+  "light_blue_dye": {
+   "name": "Tinte azul claro",
+   "icon": "item/light_blue_dye.png"
+  },
+  "light_blue_glazed_terracotta": {
+   "name": "Azulejo azul claro",
+   "icon": "block/light_blue_glazed_terracotta.png"
+  },
+  "light_blue_terracotta": {
+   "name": "Terracota azul claro",
+   "icon": "block/light_blue_terracotta.png"
+  },
+  "light_blue_wool": {
+   "name": "Lana azul claro",
+   "icon": "block/light_blue_wool.png"
+  },
+  "light_gray_banner": {
+   "name": "Estandarte gris claro",
+   "icon": "block/light_gray_wool.png"
+  },
+  "light_gray_bed": {
+   "name": "Cama gris claro",
+   "icon": "block/light_gray_wool.png"
+  },
+  "light_gray_carpet": {
+   "name": "Alfombra gris claro",
+   "icon": "block/light_gray_wool.png"
+  },
+  "light_gray_dye": {
+   "name": "Tinte gris claro",
+   "icon": "item/light_gray_dye.png"
+  },
+  "light_gray_glazed_terracotta": {
+   "name": "Azulejo gris claro",
+   "icon": "block/light_gray_glazed_terracotta.png"
+  },
+  "light_gray_terracotta": {
+   "name": "Terracota gris claro",
+   "icon": "block/light_gray_terracotta.png"
+  },
+  "light_gray_wool": {
+   "name": "Lana gris claro",
+   "icon": "block/light_gray_wool.png"
+  },
+  "lime_banner": {
+   "name": "Estandarte verde lima",
+   "icon": "block/lime_wool.png"
+  },
+  "lime_bed": {
+   "name": "Cama verde lima",
+   "icon": "block/lime_wool.png"
+  },
+  "lime_carpet": {
+   "name": "Alfombra verde lima",
+   "icon": "block/lime_wool.png"
+  },
+  "lime_dye": {
+   "name": "Tinte verde lima",
+   "icon": "item/lime_dye.png"
+  },
+  "lime_glazed_terracotta": {
+   "name": "Azulejo verde lima",
+   "icon": "block/lime_glazed_terracotta.png"
+  },
+  "lime_terracotta": {
+   "name": "Terracota verde lima",
+   "icon": "block/lime_terracotta.png"
+  },
+  "lime_wool": {
+   "name": "Lana verde lima",
+   "icon": "block/lime_wool.png"
+  },
+  "magenta_banner": {
+   "name": "Estandarte magenta",
+   "icon": "block/magenta_wool.png"
+  },
+  "magenta_bed": {
+   "name": "Cama magenta",
+   "icon": "block/magenta_wool.png"
+  },
+  "magenta_carpet": {
+   "name": "Alfombra magenta",
+   "icon": "block/magenta_wool.png"
+  },
+  "magenta_dye": {
+   "name": "Tinte magenta",
+   "icon": "item/magenta_dye.png"
+  },
+  "magenta_glazed_terracotta": {
+   "name": "Azulejo magenta",
+   "icon": "block/magenta_glazed_terracotta.png"
+  },
+  "magenta_terracotta": {
+   "name": "Terracota magenta",
+   "icon": "block/magenta_terracotta.png"
+  },
+  "magenta_wool": {
+   "name": "Lana magenta",
+   "icon": "block/magenta_wool.png"
+  },
+  "map": {
+   "name": "Mapa en blanco",
+   "icon": "item/map.png"
+  },
+  "melon": {
+   "name": "Sandía",
+   "icon": "block/melon_side.png"
+  },
+  "mutton": {
+   "name": "Cordero crudo",
+   "icon": "item/mutton.png"
+  },
+  "nether_wart": {
+   "name": "Verruga del Nether",
+   "icon": "item/nether_wart.png"
+  },
+  "oak_boat": {
+   "name": "Barca de roble",
+   "icon": "item/oak_boat.png"
+  },
+  "ocean_monument_map": {
+   "name": "Mapa de monumento oceánico",
+   "icon": "item/ocean_monument_map.png"
+  },
+  "orange_banner": {
+   "name": "Estandarte naranja",
+   "icon": "block/orange_wool.png"
+  },
+  "orange_bed": {
+   "name": "Cama naranja",
+   "icon": "block/orange_wool.png"
+  },
+  "orange_carpet": {
+   "name": "Alfombra naranja",
+   "icon": "block/orange_wool.png"
+  },
+  "orange_dye": {
+   "name": "Tinte naranja",
+   "icon": "item/orange_dye.png"
+  },
+  "orange_glazed_terracotta": {
+   "name": "Azulejo naranja",
+   "icon": "block/orange_glazed_terracotta.png"
+  },
+  "orange_terracotta": {
+   "name": "Terracota naranja",
+   "icon": "block/orange_terracotta.png"
+  },
+  "orange_wool": {
+   "name": "Lana naranja",
+   "icon": "block/orange_wool.png"
+  },
+  "painting": {
+   "name": "Cuadro",
+   "icon": "item/painting.png"
+  },
+  "paper": {
+   "name": "Papel",
+   "icon": "item/paper.png"
+  },
+  "pink_banner": {
+   "name": "Estandarte rosa",
+   "icon": "block/pink_wool.png"
+  },
+  "pink_bed": {
+   "name": "Cama rosa",
+   "icon": "block/pink_wool.png"
+  },
+  "pink_carpet": {
+   "name": "Alfombra rosa",
+   "icon": "block/pink_wool.png"
+  },
+  "pink_dye": {
+   "name": "Tinte rosa",
+   "icon": "item/pink_dye.png"
+  },
+  "pink_glazed_terracotta": {
+   "name": "Azulejo rosa",
+   "icon": "block/pink_glazed_terracotta.png"
+  },
+  "pink_terracotta": {
+   "name": "Terracota rosa",
+   "icon": "block/pink_terracotta.png"
+  },
+  "pink_wool": {
+   "name": "Lana rosa",
+   "icon": "block/pink_wool.png"
+  },
+  "plains_village_map": {
+   "name": "Mapa de aldea de llanura",
+   "icon": "item/plains_village_map.png"
+  },
+  "polished_andesite": {
+   "name": "Andesita pulida",
+   "icon": "block/polished_andesite.png"
+  },
+  "polished_diorite": {
+   "name": "Diorita pulida",
+   "icon": "block/polished_diorite.png"
+  },
+  "polished_granite": {
+   "name": "Granito pulido",
+   "icon": "block/polished_granite.png"
+  },
+  "porkchop": {
+   "name": "Chuleta de cerdo cruda",
+   "icon": "item/porkchop.png"
+  },
+  "potato": {
+   "name": "Patata",
+   "icon": "item/potato.png"
+  },
+  "pufferfish": {
+   "name": "Pez globo",
+   "icon": "item/pufferfish.png"
+  },
+  "pumpkin": {
+   "name": "Calabaza",
+   "icon": "block/pumpkin_side.png"
+  },
+  "pumpkin_pie": {
+   "name": "Tarta de calabaza",
+   "icon": "item/pumpkin_pie.png"
+  },
+  "purple_banner": {
+   "name": "Estandarte morado",
+   "icon": "block/purple_wool.png"
+  },
+  "purple_bed": {
+   "name": "Cama morada",
+   "icon": "block/purple_wool.png"
+  },
+  "purple_carpet": {
+   "name": "Alfombra morada",
+   "icon": "block/purple_wool.png"
+  },
+  "purple_dye": {
+   "name": "Tinte morado",
+   "icon": "item/purple_dye.png"
+  },
+  "purple_glazed_terracotta": {
+   "name": "Azulejo morado",
+   "icon": "block/purple_glazed_terracotta.png"
+  },
+  "purple_terracotta": {
+   "name": "Terracota morada",
+   "icon": "block/purple_terracotta.png"
+  },
+  "purple_wool": {
+   "name": "Lana morada",
+   "icon": "block/purple_wool.png"
+  },
+  "quartz": {
+   "name": "Cuarzo del Nether",
+   "icon": "item/quartz.png"
+  },
+  "quartz_block": {
+   "name": "Cuarzo",
+   "icon": "block/quartz_block_side.png"
+  },
+  "quartz_pillar": {
+   "name": "Pilar de cuarzo",
+   "icon": "block/quartz_pillar_side.png"
+  },
+  "rabbit": {
+   "name": "Conejo crudo",
+   "icon": "item/rabbit.png"
+  },
+  "rabbit_foot": {
+   "name": "Pata de conejo",
+   "icon": "item/rabbit_foot.png"
+  },
+  "rabbit_hide": {
+   "name": "Piel de conejo",
+   "icon": "item/rabbit_hide.png"
+  },
+  "rabbit_stew": {
+   "name": "Estofado de conejo",
+   "icon": "item/rabbit_stew.png"
+  },
+  "red_banner": {
+   "name": "Estandarte rojo",
+   "icon": "block/red_wool.png"
+  },
+  "red_bed": {
+   "name": "Cama roja",
+   "icon": "block/red_wool.png"
+  },
+  "red_candle": {
+   "name": "Vela roja",
+   "icon": "item/red_candle.png"
+  },
+  "red_carpet": {
+   "name": "Alfombra roja",
+   "icon": "block/red_wool.png"
+  },
+  "red_dye": {
+   "name": "Tinte rojo",
+   "icon": "item/red_dye.png"
+  },
+  "red_glazed_terracotta": {
+   "name": "Azulejo rojo",
+   "icon": "block/red_glazed_terracotta.png"
+  },
+  "red_terracotta": {
+   "name": "Terracota roja",
+   "icon": "block/red_terracotta.png"
+  },
+  "red_wool": {
+   "name": "Lana roja",
+   "icon": "block/red_wool.png"
+  },
+  "redstone": {
+   "name": "Polvo de redstone",
+   "icon": "item/redstone.png"
+  },
+  "rotten_flesh": {
+   "name": "Carne podrida",
+   "icon": "item/rotten_flesh.png"
+  },
+  "saddle": {
+   "name": "Montura",
+   "icon": "item/saddle.png"
+  },
+  "salmon": {
+   "name": "Salmón crudo",
+   "icon": "item/salmon.png"
+  },
+  "savanna_village_map": {
+   "name": "Mapa de aldea de sabana",
+   "icon": "item/savanna_village_map.png"
+  },
+  "shears": {
+   "name": "Tijeras",
+   "icon": "item/shears.png"
+  },
+  "shield": {
+   "name": "Escudo",
+   "icon": "entity/shield/shield_base_nopattern.png"
+  },
+  "snowy_village_map": {
+   "name": "Mapa de aldea de llanura nevada",
+   "icon": "item/snowy_village_map.png"
+  },
+  "spruce_boat": {
+   "name": "Barca de abeto",
+   "icon": "item/spruce_boat.png"
+  },
+  "stick": {
+   "name": "Palo",
+   "icon": "item/stick.png"
+  },
+  "stone": {
+   "name": "Piedra",
+   "icon": "block/stone.png"
+  },
+  "stone_axe": {
+   "name": "Hacha de piedra",
+   "icon": "item/stone_axe.png"
+  },
+  "stone_hoe": {
+   "name": "Azada de piedra",
+   "icon": "item/stone_hoe.png"
+  },
+  "stone_pickaxe": {
+   "name": "Pico de piedra",
+   "icon": "item/stone_pickaxe.png"
+  },
+  "stone_shovel": {
+   "name": "Pala de piedra",
+   "icon": "item/stone_shovel.png"
+  },
+  "string": {
+   "name": "Hilo",
+   "icon": "item/string.png"
+  },
+  "suspicious_stew": {
+   "name": "Estofado sospechoso",
+   "icon": "item/suspicious_stew.png"
+  },
+  "swamp_hut_map": {
+   "name": "Mapa de cabaña de pantano",
+   "icon": "item/swamp_hut_map.png"
+  },
+  "sweet_berries": {
+   "name": "Bayas dulces",
+   "icon": "item/sweet_berries.png"
+  },
+  "taiga_village_map": {
+   "name": "Mapa de aldea de taiga",
+   "icon": "item/taiga_village_map.png"
+  },
+  "tipped_arrow": {
+   "name": "Flecha con efecto",
+   "icon": "item/tipped_arrow_base.png"
+  },
+  "tripwire_hook": {
+   "name": "Gancho de cuerda",
+   "icon": "block/tripwire_hook.png"
+  },
+  "tropical_fish": {
+   "name": "Pez tropical",
+   "icon": "item/tropical_fish.png"
+  },
+  "turtle_scute": {
+   "name": "Escama de tortuga",
+   "icon": "item/turtle_scute.png"
+  },
+  "wheat": {
+   "name": "Trigo",
+   "icon": "item/wheat.png"
+  },
+  "white_banner": {
+   "name": "Estandarte blanco",
+   "icon": "block/white_wool.png"
+  },
+  "white_bed": {
+   "name": "Cama blanca",
+   "icon": "block/white_wool.png"
+  },
+  "white_carpet": {
+   "name": "Alfombra blanca",
+   "icon": "block/white_wool.png"
+  },
+  "white_dye": {
+   "name": "Tinte blanco",
+   "icon": "item/white_dye.png"
+  },
+  "white_glazed_terracotta": {
+   "name": "Azulejo blanco",
+   "icon": "block/white_glazed_terracotta.png"
+  },
+  "white_terracotta": {
+   "name": "Terracota blanca",
+   "icon": "block/white_terracotta.png"
+  },
+  "white_wool": {
+   "name": "Lana blanca",
+   "icon": "block/white_wool.png"
+  },
+  "woodland_mansion_map": {
+   "name": "Mapa de mansión del bosque",
+   "icon": "item/woodland_mansion_map.png"
+  },
+  "writable_book": {
+   "name": "Libro y pluma",
+   "icon": "item/writable_book.png"
+  },
+  "yellow_banner": {
+   "name": "Estandarte amarillo",
+   "icon": "block/yellow_wool.png"
+  },
+  "yellow_bed": {
+   "name": "Cama amarilla",
+   "icon": "block/yellow_wool.png"
+  },
+  "yellow_candle": {
+   "name": "Vela amarilla",
+   "icon": "item/yellow_candle.png"
+  },
+  "yellow_carpet": {
+   "name": "Alfombra amarilla",
+   "icon": "block/yellow_wool.png"
+  },
+  "yellow_dye": {
+   "name": "Tinte amarillo",
+   "icon": "item/yellow_dye.png"
+  },
+  "yellow_glazed_terracotta": {
+   "name": "Azulejo amarillo",
+   "icon": "block/yellow_glazed_terracotta.png"
+  },
+  "yellow_terracotta": {
+   "name": "Terracota amarilla",
+   "icon": "block/yellow_terracotta.png"
+  },
+  "yellow_wool": {
+   "name": "Lana amarilla",
+   "icon": "block/yellow_wool.png"
+  }
+ }
+}

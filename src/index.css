@@ -1,0 +1,261 @@
+@import "tailwindcss";
+@import "tw-animate-css";
+@import "shadcn/tailwind.css";
+@import "@fontsource-variable/inter";
+@import "@fontsource-variable/jetbrains-mono";
+
+@custom-variant dark (&:is(.dark *));
+
+@theme inline {
+    --color-enchant: #c78aff;
+    --color-emerald-mc: #4ade80;
+    --color-gold-mc: #ffc94d;
+    --color-redstone: #ff5a6e;
+    --color-sky: #6cb6ff;
+    --color-raised: var(--raised);
+    --color-brand: var(--primary);
+    --color-amber-tech: #ffb35c;
+    --font-heading: var(--font-sans);
+    --font-sans: 'Inter Variable', sans-serif;
+    --font-mono: 'JetBrains Mono Variable', ui-monospace, monospace;
+    --color-sidebar-ring: var(--sidebar-ring);
+    --color-sidebar-border: var(--sidebar-border);
+    --color-sidebar-accent-foreground: var(--sidebar-accent-foreground);
+    --color-sidebar-accent: var(--sidebar-accent);
+    --color-sidebar-primary-foreground: var(--sidebar-primary-foreground);
+    --color-sidebar-primary: var(--sidebar-primary);
+    --color-sidebar-foreground: var(--sidebar-foreground);
+    --color-sidebar: var(--sidebar);
+    --color-chart-5: var(--chart-5);
+    --color-chart-4: var(--chart-4);
+    --color-chart-3: var(--chart-3);
+    --color-chart-2: var(--chart-2);
+    --color-chart-1: var(--chart-1);
+    --color-ring: var(--ring);
+    --color-input: var(--input);
+    --color-border: var(--border);
+    --color-destructive: var(--destructive);
+    --color-accent-foreground: var(--accent-foreground);
+    --color-accent: var(--accent);
+    --color-muted-foreground: var(--muted-foreground);
+    --color-muted: var(--muted);
+    --color-secondary-foreground: var(--secondary-foreground);
+    --color-secondary: var(--secondary);
+    --color-primary-foreground: var(--primary-foreground);
+    --color-primary: var(--primary);
+    --color-popover-foreground: var(--popover-foreground);
+    --color-popover: var(--popover);
+    --color-card-foreground: var(--card-foreground);
+    --color-card: var(--card);
+    --color-foreground: var(--foreground);
+    --color-background: var(--background);
+    --radius-sm: calc(var(--radius) * 0.6);
+    --radius-md: calc(var(--radius) * 0.8);
+    --radius-lg: var(--radius);
+    --radius-xl: calc(var(--radius) * 1.4);
+    --radius-2xl: calc(var(--radius) * 1.8);
+    --radius-3xl: calc(var(--radius) * 2.2);
+    --radius-4xl: calc(var(--radius) * 2.6);
+}
+
+:root {
+    --background: oklch(1 0 0);
+    --foreground: oklch(0.145 0 0);
+    --card: oklch(1 0 0);
+    --card-foreground: oklch(0.145 0 0);
+    --popover: oklch(1 0 0);
+    --popover-foreground: oklch(0.145 0 0);
+    --primary: oklch(0.205 0 0);
+    --primary-foreground: oklch(0.985 0 0);
+    --secondary: oklch(0.97 0 0);
+    --secondary-foreground: oklch(0.205 0 0);
+    --muted: oklch(0.97 0 0);
+    --muted-foreground: oklch(0.556 0 0);
+    --accent: oklch(0.97 0 0);
+    --accent-foreground: oklch(0.205 0 0);
+    --destructive: oklch(0.577 0.245 27.325);
+    --border: oklch(0.922 0 0);
+    --input: oklch(0.922 0 0);
+    --ring: oklch(0.708 0 0);
+    --chart-1: oklch(0.87 0 0);
+    --chart-2: oklch(0.556 0 0);
+    --chart-3: oklch(0.439 0 0);
+    --chart-4: oklch(0.371 0 0);
+    --chart-5: oklch(0.269 0 0);
+    --radius: 0.625rem;
+    --sidebar: oklch(0.985 0 0);
+    --sidebar-foreground: oklch(0.145 0 0);
+    --sidebar-primary: oklch(0.205 0 0);
+    --sidebar-primary-foreground: oklch(0.985 0 0);
+    --sidebar-accent: oklch(0.97 0 0);
+    --sidebar-accent-foreground: oklch(0.205 0 0);
+    --sidebar-border: oklch(0.922 0 0);
+    --sidebar-ring: oklch(0.708 0 0);
+}
+
+.dark {
+    /* Inspirado en Lunar Client: fondo de imagen desenfocada, paneles de cristal, blanco como acento */
+    --background: #07090d;
+    --foreground: #f4f6fb;
+    --card: rgb(255 255 255 / 4%);
+    --card-foreground: #f4f6fb;
+    --raised: rgb(255 255 255 / 6%);
+    --popover: #10141b;
+    --popover-foreground: #f4f6fb;
+    --primary: #f4f6fb;
+    --primary-foreground: #0b0d12;
+    --secondary: rgb(255 255 255 / 8%);
+    --secondary-foreground: #f4f6fb;
+    --muted: rgb(255 255 255 / 6%);
+    --muted-foreground: #8b93a3;
+    --accent: rgb(255 255 255 / 9%);
+    --accent-foreground: #f4f6fb;
+    --destructive: #ff5a6e;
+    --border: rgb(255 255 255 / 8%);
+    --input: rgb(255 255 255 / 10%);
+    --ring: rgb(255 255 255 / 40%);
+    --chart-1: #6cb6ff;
+    --chart-2: #ffb35c;
+    --chart-3: #4ade80;
+    --chart-4: #c49bff;
+    --chart-5: #ff5a6e;
+    --radius: 0.75rem;
+    --sidebar: transparent;
+    --sidebar-foreground: #f4f6fb;
+    --sidebar-primary: #f4f6fb;
+    --sidebar-primary-foreground: #0b0d12;
+    --sidebar-accent: rgb(255 255 255 / 8%);
+    --sidebar-accent-foreground: #f4f6fb;
+    --sidebar-border: rgb(255 255 255 / 8%);
+    --sidebar-ring: rgb(255 255 255 / 40%);
+}
+
+@layer base {
+  * {
+    @apply border-border outline-ring/50;
+    }
+  body {
+    @apply bg-background text-foreground;
+    }
+  html {
+    @apply font-sans;
+    }
+}
+/* ---------- Texturas de Minecraft ---------- */
+.pixelated { image-rendering: pixelated; }
+.mc-icon { display: inline-grid; place-items: center; flex-shrink: 0; }
+.mc-icon-img { display: block; background-repeat: no-repeat; image-rendering: pixelated; position: relative; }
+.mc-icon-img.glint::after {
+  content: ''; position: absolute; inset: 0;
+  background: linear-gradient(115deg, transparent 35%, rgba(205, 140, 255, .85) 48%, transparent 62%);
+  background-size: 300% 300%;
+  animation: glint 3.2s linear infinite;
+  -webkit-mask-image: var(--mask); mask-image: var(--mask);
+  -webkit-mask-size: 100% 100%; mask-size: 100% 100%;
+  mix-blend-mode: screen;
+}
+@keyframes glint { from { background-position: 100% 0; } to { background-position: -100% 0; } }
+
+.villager-face { position: relative; display: inline-block; flex-shrink: 0; }
+.villager-face > span { position: absolute; background-repeat: no-repeat; image-rendering: pixelated; }
+
+.tex-tile { background-image: var(--tex); background-size: 64px; image-rendering: pixelated; }
+
+::-webkit-scrollbar { width: 10px; height: 10px; }
+::-webkit-scrollbar-thumb { background: oklch(1 0 0 / 10%); border-radius: 10px; border: 2px solid transparent; background-clip: padding-box; }
+::-webkit-scrollbar-track { background: transparent; }
+
+/* Panel de cristal estilo Lunar Client */
+.card {
+  background: rgb(255 255 255 / 3.5%);
+  border: 1px solid rgb(255 255 255 / 7%);
+  border-radius: 1rem;
+  backdrop-filter: blur(18px) saturate(140%);
+  -webkit-backdrop-filter: blur(18px) saturate(140%);
+}
+.card-hover { transition: background .2s, border-color .2s; }
+.card-hover:hover { background: rgb(255 255 255 / 6%); border-color: rgb(255 255 255 / 14%); }
+.glass-strong {
+  background: rgb(10 13 19 / 72%);
+  border: 1px solid rgb(255 255 255 / 8%);
+  backdrop-filter: blur(24px) saturate(150%);
+  -webkit-backdrop-filter: blur(24px) saturate(150%);
+}
+.tabular { font-variant-numeric: tabular-nums; }
+
+/* Sin efecto rebote al llegar arriba o abajo del todo al hacer scroll */
+html, body, #root, .overflow-y-auto, .overflow-auto {
+  overscroll-behavior: none;
+}
+
+/* Rejilla que centra la última fila cuando no está completa (en vez de dejarla pegada a la izquierda).
+   Las columnas se indican con variables: --sm, --md, --lg, --xl (ver cgrid() en src/lib/utils.ts). */
+.cgrid {
+  --gap: 1rem;
+  --c: 1;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: var(--gap);
+}
+.cgrid > * { width: calc((100% - (var(--c) - 1) * var(--gap)) / var(--c)); }
+@media (min-width: 640px) { .cgrid { --c: var(--sm, 1); } }
+@media (min-width: 768px) { .cgrid { --c: var(--md, var(--sm, 1)); } }
+@media (min-width: 1024px) { .cgrid { --c: var(--lg, var(--md, var(--sm, 1))); } }
+@media (min-width: 1280px) { .cgrid { --c: var(--xl, var(--lg, var(--md, var(--sm, 1)))); } }
+
+/* ---------- Microanimaciones (2026-12-03) ----------
+   Solo CSS y solo en elementos que NO anima motion (si no, se pisan los transform).
+   .hop: el icono de una tarjeta da un saltito al pasar el ratón por la tarjeta (.card-hover o .group). */
+.hop { transition: transform .35s cubic-bezier(.34, 1.56, .64, 1); }
+.card-hover:hover .hop, .group:hover .hop { transform: translateY(-3px) scale(1.08) rotate(-5deg); }
+
+/* .pop: iconos de la barra de arriba (módulos y logo). Crecen y dan un bote arriba y abajo que termina
+   centrado, para que no se queden pegados al borde de la píldora. Usa las propiedades scale y translate
+   por separado: el crecimiento va con transición y el bote es una animación que vuelve a 0. */
+.pop { transition: scale .35s cubic-bezier(.34, 1.56, .64, 1); }
+.group:hover .pop { scale: 1.18; animation: bob .45s ease-out; }
+@keyframes bob { 0%, 100% { translate: 0 0; } 35% { translate: 0 -3px; } 70% { translate: 0 1px; } }
+
+/* Iconos dentro de los botones: cada uno se mueve a su manera. */
+[data-slot="button"] svg { transition: transform .3s cubic-bezier(.34, 1.56, .64, 1); }
+[data-slot="button"]:hover svg.lucide-arrow-right { transform: translateX(3px); }
+[data-slot="button"]:hover svg.lucide-arrow-left { transform: translateX(-3px); }
+[data-slot="button"]:hover svg.lucide-external-link { transform: translate(2px, -2px); }
+[data-slot="button"]:hover svg.lucide-download { transform: translateY(2px); }
+[data-slot="button"]:hover svg.lucide-circle-play, [data-slot="button"]:hover svg.lucide-play-circle { transform: scale(1.18); }
+[data-slot="button"]:hover svg.lucide-sparkles { transform: rotate(18deg) scale(1.2); }
+[data-slot="button"]:hover svg.lucide-copy { transform: translate(-1px, -1px); }
+[data-slot="button"]:hover svg.lucide-house, [data-slot="button"]:hover svg.lucide-home { transform: translateY(-2px); }
+[data-slot="button"]:hover svg.lucide-shuffle, [data-slot="button"]:hover svg.lucide-dices { transform: rotate(-15deg); }
+
+/* Brillo que cruza "MCSheet" en el título del Inicio (una vez al entrar y otra al pasar el ratón). */
+.shine {
+  background: linear-gradient(110deg, var(--color-emerald-mc) 42%, #e6ffef 50%, var(--color-emerald-mc) 58%) 100% 0 / 250% 100%;
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  animation: shine 1.4s .5s ease-in-out both;
+}
+.shine:hover { animation: shine 1.1s ease-in-out; }
+@keyframes shine { from { background-position: 100% 0 } to { background-position: 0 0 } }
+
+/* Llama del filtro "Enormes" cuando está activo. */
+.flicker { animation: flicker 1.2s ease-in-out infinite; transform-origin: 50% 90%; }
+@keyframes flicker {
+  0%, 100% { transform: scale(1) rotate(0); }
+  25% { transform: scale(1.12, .94) rotate(-6deg); }
+  50% { transform: scale(.95, 1.1) rotate(4deg); }
+  75% { transform: scale(1.08, .97) rotate(-3deg); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .hop, .pop, [data-slot="button"] svg { transition: none; }
+  .group:hover .pop { animation: none; }
+  .shine, .flicker { animation: none; }
+}
+
+/* Es una app de escritorio: el texto de la interfaz no se selecciona al arrastrar o hacer doble clic.
+   Solo se puede seleccionar lo que se escribe (buscador, semilla, coordenadas...). */
+body { user-select: none; -webkit-user-select: none; }
+input, textarea, [contenteditable="true"] { user-select: text; -webkit-user-select: text; }
