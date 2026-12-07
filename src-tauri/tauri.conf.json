@@ -1,6 +1,7 @@
 {
   "$schema": "../node_modules/@tauri-apps/cli/config.schema.json",
   "productName": "MCSheet",
+  "mainBinaryName": "MCSheet",
   "version": "1.0.0",
   "identifier": "com.crafteo.app",
   "build": {
