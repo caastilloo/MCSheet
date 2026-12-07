@@ -149,8 +149,11 @@ export class MapView {
     this.stop()
     const from = { x: this.cx, z: this.cz, l: Math.log(this.bpp) }
     const to = { x, z, l: Math.log(Math.min(MAX_BPP, Math.max(MIN_BPP, bpp))) }
-    const t0 = performance.now()
+    // El tiempo cuenta desde el primer fotograma: la marca de tiempo de requestAnimationFrame
+    // puede ir por detrás de performance.now() y el viaje saltaba hacia atrás.
+    let t0 = -1
     const step = (now: number) => {
+      if (t0 < 0) t0 = now
       const k = Math.min(1, (now - t0) / ms)
       const e = 1 - Math.pow(1 - k, 3)
       this.cx = from.x + (to.x - from.x) * e

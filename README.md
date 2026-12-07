@@ -17,6 +17,13 @@
   <a href="README.en.md"><img src="https://img.shields.io/badge/lang-English-lightgrey.svg" alt="English"></a>
 </p>
 
+<p align="center">
+  <a href="docs/video/mcsheet-promo.mp4"><picture>
+    <source srcset="https://github.com/caastilloo/MCSheet/raw/main/docs/img/mcsheet-preview.avif" type="image/avif">
+    <img src="docs/img/mcsheet-preview.webp" alt="MCSheet en acción" width="900">
+  </picture></a><br>
+</p>
+
 ## Índice
 
 <div align="center">
